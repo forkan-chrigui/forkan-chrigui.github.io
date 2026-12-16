@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forkan Chrigui · Portfolio d’ingénieur</title>
+<meta name="description" content="Portfolio de Forkan Chrigui, élève ingénieur en génie mécanique, productique et supply chain (ENSIT, Tunis) : optimisation, production, simulation et conception.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="brand" href="#hero">Forkan Chrigui</a>
+  <nav aria-label="Navigation principale">
+    <a href="#projets" data-i18n="nav.projects">Projets</a>
+    <a href="#stages" data-i18n="nav.stages">Stages</a>
+    <a href="#competences" data-i18n="nav.skills">Compétences</a>
+    <a href="#parcours" data-i18n="nav.education">Parcours</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="lang" id="lang" type="button" aria-label="Changer de langue">EN</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="hero-text">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio d’ingénieur · 2026</p>
+    <h1>Forkan<br>Chrigui</h1>
+    <p class="lead" data-i18n="hero.lead">Élève ingénieur en génie mécanique, productique et supply chain à l’ENSIT (Tunis). J’optimise des flux, je dimensionne des installations et je simule des systèmes mécaniques.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projets" data-i18n="hero.cta1">Voir les projets</a>
+      <a class="btn" id="cv-btn" href="cv.pdf" hidden data-i18n="hero.cv">Télécharger le CV</a>
+      <a class="btn" href="#contact" data-i18n="hero.cta2">Me contacter</a>
+    </div>
+    <ul class="tags"><li data-i18n="tag.opt">Optimisation</li><li data-i18n="tag.prod">Production et lean</li><li data-i18n="tag.sim">Simulation et CAO</li><li data-i18n="tag.erp">ERP et supply chain</li><li data-i18n="tag.ent">Entrepreneuriat</li></ul>
+  </div>
+  <div class="stats" aria-label="Chiffres clés">
+    <div class="stat"><p class="v">15</p><p class="l" data-i18n="stat.1">solutions de Pareto calculées en moins de 90 s (logistique inverse)</p></div>
+    <div class="stat"><p class="v">−33 %</p><p class="l" data-i18n="stat.2">de temps de changement de série grâce au SMED (45 → 30 min)</p></div>
+    <div class="stat"><p class="v">46,3 %</p><p class="l" data-i18n="stat.3">de ruptures de composants évitées dans la simulation ERP (scénario S7)</p></div>
+  </div>
+</section>
+
+<section id="projets">
+  <div class="sec-head"><h2 data-i18n="sec.projects">Projets</h2><p class="sub" data-i18n="sec.projects.sub">Chaque projet présente la question, la méthode et le résultat chiffré tiré du rapport.</p></div>
+  <div class="filters" id="filters" role="tablist" aria-label="Filtrer les projets"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="stages" class="alt">
+  <div class="sec-head"><h2 data-i18n="sec.stages">Stages en entreprise</h2><p class="sub" data-i18n="sec.stages.sub">Deux expériences de terrain : un stage technicien sur un skid de pompage et un stage d’initiation en poste de transport électrique.</p></div>
+  <div class="grid" id="grid-stages"></div>
+</section>
+
+<section id="competences">
+  <div class="sec-head"><h2 data-i18n="sec.skills">Compétences</h2></div>
+  <div class="skills" id="skills"></div>
+  <h3 class="cert-title" data-i18n="sec.cert">Certifications et formations en ligne</h3>
+  <ul class="certs">
+    <li><strong>SAP S/4HANA – Production Planning</strong> <span data-i18n="cert.1">formation en ligne, SAP Learning</span><em>2026</em></li>
+    <li><strong>Fundamentals of SAP Material Management (MM)</strong> <span data-i18n="cert.2">formation en ligne, Alison, score 96 %</span><em>11/2026</em></li>
+    <li><strong>ISO 9001:2015 – Management de la qualité</strong> <span data-i18n="cert.3">certification, The Knights of Safety Academy</span><em>2024</em></li>
+  </ul>
+</section>
+
+<section id="parcours" class="alt">
+  <div class="sec-head"><h2 data-i18n="sec.education">Parcours</h2></div>
+  <div class="timeline">
+    <div class="tl"><p class="when">2025 – 2026</p><div><h3 data-i18n="edu.1.t">Cycle ingénieur, Génie Mécanique, 3GM Productique</h3><p>ENSIT · École Nationale Supérieure d’Ingénieurs de Tunis</p></div></div>
+    <div class="tl"><p class="when">2023 – 2025</p><div><h3 data-i18n="edu.2.t">Cycle ingénieur, Génie Mécanique, 1re et 2e années</h3><p data-i18n="edu.2.d">Projets de fin d’année, stage d’initiation, TP de CAO, de robotique et de procédés.</p></div></div>
+    <div class="tl"><p class="when" data-i18n="lang.t">Langues</p><div><h3 data-i18n="lang.v">Arabe (langue maternelle) · Français (C1) · Anglais (C1)</h3></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="sec-head"><h2 data-i18n="sec.contact">Contact</h2><p class="sub" data-i18n="sec.contact.sub">Les codes de mes projets d’optimisation sont publiés sur GitHub.</p></div>
+  <div class="contact">
+    <a class="btn primary" href="https://github.com/forkan-chrigui" target="_blank" rel="noopener">GitHub · forkan-chrigui</a>
+    <a class="btn" id="mail-btn" href="#" hidden></a>
+    <a class="btn" id="in-btn" href="#" hidden target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer><p>© <span id="year"></span> Forkan Chrigui · <span data-i18n="foot">Portfolio d’ingénieur, ENSIT</span></p><a href="#top" data-i18n="foot.top">Haut de page ↑</a></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <button class="close" id="dlg-close" type="button" aria-label="Fermer">×</button>
+  <div id="dlg-body"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
