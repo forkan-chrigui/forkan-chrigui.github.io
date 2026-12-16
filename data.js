@@ -82,7 +82,7 @@ window.SKILLS = {
 // cat : opt | prod | sim | ent | stage
 window.PROJECTS = [
 {
-  id:"logistique-inverse", cat:"opt", img:"assets/chart-pareto.png", period:"09–10/2026",
+  id:"logistique-inverse", cat:"opt", img:"chart-pareto.png", period:"09–10/2026",
   alt:{fr:"Front de Pareto de 15 solutions : tonnage valorisé en fonction du coût annuel",en:"Pareto front of 15 solutions: recovered tonnage versus annual cost"},
   title:{fr:"Logistique inverse : front de Pareto",en:"Reverse logistics: Pareto front"},
   tags:["PLNE","Python","PuLP","HiGHS"],
@@ -101,7 +101,7 @@ window.PROJECTS = [
   src:{fr:"Rapport de projet : logistique inverse.",en:"Project report: reverse logistics."}
 },
 {
-  id:"erp", cat:"opt", img:"assets/chart-erp.png", period:"01–05/2026",
+  id:"erp", cat:"opt", img:"chart-erp.png", period:"01–05/2026",
   alt:{fr:"Ruptures de composants évitées pour huit scénarios, le scénario S7 est le meilleur",en:"Component stock-outs avoided across eight scenarios, with S7 the best"},
   title:{fr:"ERP Prélude et calcul MRP",en:"Prélude ERP and MRP calculation"},
   tags:["ERP Prélude","MRP","Scénarios"],
@@ -120,7 +120,7 @@ window.PROJECTS = [
   src:{fr:"Rapport de configuration ERP Prélude et calcul MRP.",en:"Prélude ERP configuration and MRP report."}
 },
 {
-  id:"flowshop", cat:"opt", img:"assets/chart-flowshop.png", period:"02–05/2025",
+  id:"flowshop", cat:"opt", img:"chart-flowshop.png", period:"02–05/2025",
   alt:{fr:"Temps de calcul de quatre méthodes d’ordonnancement sur 50 tâches et 5 machines",en:"Computation time of four scheduling methods on 50 jobs and 5 machines"},
   title:{fr:"Flow shop : CP, PLNE et Q-learning",en:"Flow shop: CP, MILP and Q-learning"},
   tags:["CPLEX","PLNE","CP","Q-learning","Python"],
@@ -137,7 +137,7 @@ window.PROJECTS = [
   src:{fr:"Rapport flow shop CP, PLNE et Q-learning.",en:"Flow shop report: CP, MILP and Q-learning."}
 },
 {
-  id:"smed", cat:"prod", img:"assets/chart-smed.png", period:"10–12/2025",
+  id:"smed", cat:"prod", img:"chart-smed.png", period:"10–12/2025",
   alt:{fr:"Diagramme en cascade du changement de série de 45 à 30 minutes",en:"Waterfall chart of the changeover from 45 to 30 minutes"},
   title:{fr:"SMED : changement de série de 45 à 30 min",en:"SMED: changeover from 45 to 30 min"},
   tags:["SMED","VSM","Yamazumi","SimPy"],
@@ -156,7 +156,7 @@ window.PROJECTS = [
   src:{fr:"Fiche de synthèse SMED.",en:"SMED summary sheet."}
 },
 {
-  id:"iso", cat:"prod", img:"assets/iso-carto.png", period:"2023–2024",
+  id:"iso", cat:"prod", img:"iso-carto.png", period:"2023–2024",
   alt:{fr:"Cartographie des processus d’une entreprise fictive de jus de fraise",en:"Process map of a fictional strawberry-juice company"},
   title:{fr:"ISO 9001 : projet de fin d’année",en:"ISO 9001: end-of-year project"},
   tags:["ISO 9001","Processus","KPI","PDCA"],
@@ -175,7 +175,7 @@ window.PROJECTS = [
   src:{fr:"Rapport de projet de fin d’année, 1re Génie Mécanique, 2023-2024.",en:"End-of-year project report, 1st-year Mechanical Engineering, 2023-2024."}
 },
 {
-  id:"abaqus", cat:"sim", img:"assets/abaqus-deformation.jpg", period:"01–05/2026",
+  id:"abaqus", cat:"sim", img:"abaqus-deformation.jpg", period:"01–05/2026",
   alt:{fr:"Champ de déformation d’une plaque multicouche acier-aluminium simulée sous Abaqus",en:"Strain field of a steel-aluminium multilayer plate simulated in Abaqus"},
   title:{fr:"Abaqus : plaques acier-aluminium (FGM)",en:"Abaqus: steel-aluminium plates (FGM)"},
   tags:["Abaqus","Éléments finis","FGM"],
@@ -194,7 +194,7 @@ window.PROJECTS = [
   src:{fr:"Rapport PFA 2.",en:"Second-year project report (PFA 2)."}
 },
 {
-  id:"robodk", cat:"sim", img:"assets/robot-trajectoire.png", period:"01–05/2026",
+  id:"robodk", cat:"sim", img:"robot-trajectoire.png", period:"01–05/2026",
   alt:{fr:"Robot Epson C3 simulé sous RoboDK avec la trajectoire d’un pion entre deux maquettes",en:"Epson C3 robot simulated in RoboDK with the trajectory of a peg between two mock-ups"},
   title:{fr:"Robot Epson C3 sous RoboDK",en:"Epson C3 robot in RoboDK"},
   tags:["RoboDK","Python","SPEL+"],
@@ -231,7 +231,7 @@ window.PROJECTS = [
   src:{fr:"ENSIT, 2024-2025.",en:"ENSIT, 2024-2025."}
 },
 {
-  id:"pao", cat:"sim", img:"assets/bielle-3d.png", period:"2025–2026",
+  id:"pao", cat:"sim", img:"bielle-3d.png", period:"2025–2026",
   alt:{fr:"Bielle forgée modélisée sous CATIA V5",en:"Forged connecting rod modelled in CATIA V5"},
   title:{fr:"Forgeage et moulage sous CATIA V5",en:"Forging and sand casting in CATIA V5"},
   tags:["CATIA V5","Forgeage","Moulage"],
@@ -246,10 +246,10 @@ window.PROJECTS = [
     "Lab 2: forged connecting rod, 1 mm fillets, parting line, forging dies and drawing.",
     "Lab 3: sand casting of a clamp jaw, 14 machining allowances, 0.24 kg core, risers with H/D = 2, 20 × 40 mm runner."]},
   src:{fr:"Comptes rendus de TP1, TP2 et TP3 de PAO, 2025-2026.",en:"Computer-aided process labs 1 to 3, 2025-2026."},
-  gallery:["assets/moule-sable.png"]
+  gallery:["moule-sable.png"]
 },
 {
-  id:"cuve", cat:"sim", img:"assets/cuve-catia.png", period:"CATIA V5",
+  id:"cuve", cat:"sim", img:"cuve-catia.png", period:"CATIA V5",
   alt:{fr:"Modèle 3D d’une cuve de régulation avec nervures radiales",en:"3D model of a flow-control tank with radial ribs"},
   title:{fr:"Cuve de régulation d’eaux pluviales",en:"Stormwater flow-control tank"},
   tags:["CATIA V5","Modélisation 3D"],
@@ -264,7 +264,7 @@ window.PROJECTS = [
   src:{fr:"Modèle CATIA V5 personnel ; dimensions d’un plan constructeur, fonction d’après la fiche produit.",en:"Own CATIA V5 model; dimensions from a manufacturer drawing, function from the product sheet."}
 },
 {
-  id:"tamis", cat:"sim", img:"assets/tamis-3d.png", period:"2024–2025",
+  id:"tamis", cat:"sim", img:"tamis-3d.png", period:"2024–2025",
   alt:{fr:"Deux vues 3D du tamis de sable avec moteur, bielle-manivelle et châssis",en:"Two 3D views of the sand sieve with motor, crank-rod and frame"},
   title:{fr:"Tamis de sable vibrant à bielle-manivelle",en:"Vibrating sand sieve with crank-rod"},
   tags:["SolidWorks","Analyse fonctionnelle","AMDEC"],
@@ -283,7 +283,7 @@ window.PROJECTS = [
   src:{fr:"Rapport de projet d’ingénierie des systèmes, 2024-2025.",en:"Systems engineering project report, 2024-2025."}
 },
 {
-  id:"aquacatch", cat:"ent", img:"assets/chart-aquacatch.png", period:"2026–2027",
+  id:"aquacatch", cat:"ent", img:"chart-aquacatch.png", period:"2026–2027",
   alt:{fr:"Résultat annuel d’AquaCatch selon le nombre de sites équipés : seuil de rentabilité à 7 sites",en:"AquaCatch annual result by number of sites equipped: break-even at 7 sites"},
   title:{fr:"AquaCatch : business plan d’une start-up",en:"AquaCatch: start-up business plan"},
   tags:["Business plan","Étude financière","SARL","Startup Act"],
@@ -308,7 +308,7 @@ window.PROJECTS = [
   src:{fr:"Présentation AquaCatch, ENSIT, Création d’Entreprise, 2026/2027. Graphique recalculé à partir des chiffres de la présentation.",en:"AquaCatch presentation, ENSIT, Business Creation, 2026/2027. Chart recomputed from the presentation figures."}
 },
 {
-  id:"sndp", cat:"stage", img:"assets/sndp-synoptique.png", period:"08/06 – 08/07/2026",
+  id:"sndp", cat:"stage", img:"sndp-synoptique.png", period:"08/06 – 08/07/2026",
   alt:{fr:"Synoptique fonctionnel du skid de pompage",en:"Functional diagram of the pumping skid"},
   title:{fr:"SNDP AGIL : skid de pompage pour le soutage",en:"SNDP AGIL: pumping skid for ship bunkering"},
   tags:["Stage technicien","Pompe centrifuge","ATEX","Dimensionnement"],
@@ -329,10 +329,10 @@ window.PROJECTS = [
     "Equipment, instrumentation, safety (emergency stop ≤ 0.5 s, relief valve below 16 barg), coupling pre-selected at 91 N·m and test programme.",
     "Preliminary study: analytical calculations, assumed lengths, site survey still to do. Supervisor: Mr Aymen Gdouda."]},
   src:{fr:"Rapport de stage technicien, 3GM Productique, 2025-2026.",en:"Technician internship report, 3GM Production, 2025-2026."},
-  gallery:["assets/sndp-implantation.png","assets/sndp-reseau.png"]
+  gallery:["sndp-implantation.png","sndp-reseau.png"]
 },
 {
-  id:"steg", cat:"stage", img:"assets/steg-transfo.jpg", period:"2024–2025",
+  id:"steg", cat:"stage", img:"steg-transfo.jpg", period:"2024–2025",
   alt:{fr:"Transformateur de puissance dans un poste électrique extérieur",en:"Power transformer in an outdoor electrical substation"},
   title:{fr:"STEG : poste de transport électrique",en:"STEG: electrical transmission substation"},
   tags:["Stage d’initiation","HTB / HTA","Maintenance"],
@@ -349,6 +349,6 @@ window.PROJECTS = [
     "Protection systems: HV line bays, transformer bays (Buchholz relay), MV busbars and feeders, auxiliaries.",
     "Supervisor: Mr Chebbi Mohammed."]},
   src:{fr:"Rapport de stage d’initiation, 1re Génie Mécanique, 2024-2025. Photos issues du rapport.",en:"Introductory internship report, 1st-year Mechanical Engineering, 2024-2025. Photos taken from the report."},
-  gallery:["assets/steg-jdb.jpg"]
+  gallery:["steg-jdb.jpg"]
 }
 ];
