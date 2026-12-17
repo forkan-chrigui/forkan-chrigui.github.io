@@ -75,9 +75,10 @@
   function restartTyping(){ clearTimeout(typeTimer); typeIdx = 0; typeCh = 0; typeDel = false; typeLoop(); }
 
   /* ---------- rendu ---------- */
+  var LIGHTIMG = /^(chart-|sndp-|iso-carto|tamis-3d)/;
   function thumbHtml(p, cls){
     return p.img
-      ? '<div class="thumb'+(cls||'')+'"><img src="'+p.img+'" alt="'+esc(p.alt?p.alt[lang]:p.title[lang])+'" loading="lazy" draggable="false"></div>'
+      ? '<div class="thumb'+(cls||'')+(LIGHTIMG.test(p.img)?' chart':'')+'"><img src="'+p.img+'" alt="'+esc(p.alt?p.alt[lang]:p.title[lang])+'" loading="lazy" draggable="false"></div>'
       : '<div class="thumb noimg" aria-hidden="true"><div>CNC<br><small>CATIA V5</small></div></div>';
   }
   function tags(p){ return p.tags.map(function(t){return '<span>'+esc(t)+'</span>'}).join(''); }
