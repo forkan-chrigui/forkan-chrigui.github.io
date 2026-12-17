@@ -8,34 +8,41 @@
 <meta name="theme-color" content="#060A18">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 
 <header class="top" id="top">
-  <a class="brand" href="#accueil">Forkan Chrigui</a>
+  <a class="brand" href="#accueil">FORKAN<i>.</i>CHRIGUI</a>
   <nav aria-label="Navigation principale">
-    <a href="#parcours" data-i18n="nav.timeline">Parcours</a>
     <a href="#projets" data-i18n="nav.projects">Projets</a>
     <a href="#stages" data-i18n="nav.stages">Stages</a>
     <a href="#competences" data-i18n="nav.skills">Compétences</a>
     <a href="#contact" data-i18n="nav.contact">Contact</a>
   </nav>
-  <button class="lang" id="lang" type="button" aria-label="Changer de langue / Switch language"><span data-l="fr">FR</span><span data-l="en">EN</span></button>
+  <button class="lang" id="lang" type="button" aria-label="Changer de langue / Switch language"><span data-l="en">EN</span><span data-l="fr">FR</span></button>
 </header>
 
 <main>
 <section class="hero" id="accueil">
-  <div class="avatar"><img src="photo.jpg" alt="Portrait de Forkan Chrigui" width="400" height="400"></div>
-  <p class="hello"><span data-i18n="hero.hello">Bonjour, je suis</span> <strong>Forkan Chrigui</strong> <span class="wave" aria-hidden="true">👋</span></p>
-  <p class="typed" aria-live="off"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
-  <p class="lead" data-i18n="hero.lead">Élève ingénieur en génie mécanique, spécialité productique, à l’ENSIT (Tunis). J’optimise des flux, je dimensionne des installations et je simule des systèmes mécaniques.</p>
-  <div class="cta">
-    <a class="btn primary" href="#projets" data-i18n="hero.cta1">Voir les projets</a>
-    <a class="btn" id="cv-btn" href="cv.pdf" hidden data-i18n="hero.cv">Télécharger le CV</a>
-    <a class="btn" href="#contact" data-i18n="hero.cta2">Me contacter</a>
+  <div class="hero-grid">
+    <div class="hero-left">
+      <p class="tagline"><span data-i18n="hero.tag">Bonjour ! Du modèle à l’atelier.</span><i class="dot"></i></p>
+      <p class="eyebrow"><span class="bar"></span><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+      <h1><span data-i18n="hero.title">Voici</span><br><span class="grad">Forkan</span></h1>
+      <p class="lead" data-i18n-html="hero.lead">Je relie la <b>modélisation</b> et la <b>production</b> : optimisation (PLNE, CP), méthodes Lean et simulation 3D, <b>du calcul jusqu’à l’atelier</b>.</p>
+      <p class="open" data-i18n="hero.open">ENSIT · Tunis · Génie mécanique, 3GM Productique</p>
+      <div class="cta">
+        <a class="btn primary" href="#projets"><span data-i18n="hero.cta1">Voir les projets</span> →</a>
+        <a class="btn" id="cv-btn" href="cv.pdf" hidden data-i18n="hero.cv">Voir le CV</a>
+        <a class="btn" href="#contact" data-i18n="hero.cta2">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="avatar"><div class="ring r1"></div><div class="ring r2"></div><img src="photo.jpg" alt="Portrait de Forkan Chrigui" width="400" height="400"></div>
+    </div>
   </div>
 
   <div class="duo">
@@ -56,29 +63,24 @@
   </div>
 </section>
 
-<section id="parcours">
-  <div class="sec-head"><h2 class="big" data-i18n="sec.timeline">Parcours</h2><p class="sub" data-i18n="sec.timeline.sub">De la première année à aujourd’hui, à l’ENSIT.</p></div>
-  <ol class="timeline" id="timeline"></ol>
-  <p class="langs reveal"><span data-i18n="lang.t">Langues</span> <b id="langs"></b></p>
-</section>
-
 <section id="projets" class="wide">
-  <div class="sec-head"><h2 class="big" data-i18n="sec.projects">Projets</h2><p class="sub" data-i18n="sec.projects.sub">Survolez une carte pour la déplier, cliquez pour voir le détail. Le défilement s’arrête quand vous survolez.</p></div>
-  <div class="rowwrap">
-    <button class="arrow left" id="prev" type="button" aria-label="Précédent">‹</button>
-    <div class="row" id="row" tabindex="-1"></div>
-    <button class="arrow right" id="next" type="button" aria-label="Suivant">›</button>
+  <div class="sec-head"><h2 class="big" data-i18n="sec.projects">Projets</h2><p class="sub" data-i18n="sec.projects.sub">Ouvrez un projet pour découvrir la problématique, l’approche et les résultats.</p>
+    <div class="row-ctrl"><span id="rowhint" data-i18n="row.hint">Survolez pour mettre en pause</span><button class="arrow" id="prev" type="button" aria-label="Précédent">←</button><button class="arrow" id="next" type="button" aria-label="Suivant">→</button></div>
   </div>
+  <div class="rowwrap"><div class="row" id="row" tabindex="-1"></div></div>
 </section>
 
-<section id="stages">
-  <div class="sec-head"><h2 class="big" data-i18n="sec.stages">Stages en entreprise</h2><p class="sub" data-i18n="sec.stages.sub">Deux expériences de terrain.</p></div>
-  <div class="stages" id="stages-list"></div>
+<section id="stages" class="wide">
+  <div class="sec-head"><h2 class="big" data-i18n="sec.stages">Stages en entreprise</h2><p class="sub" data-i18n="sec.stages.sub">Deux expériences de terrain.</p>
+    <div class="row-ctrl"><span data-i18n="row.hint">Survolez pour mettre en pause</span><button class="arrow" id="prev2" type="button" aria-label="Précédent">←</button><button class="arrow" id="next2" type="button" aria-label="Suivant">→</button></div>
+  </div>
+  <div class="rowwrap"><div class="row" id="row2" tabindex="-1"></div></div>
 </section>
 
 <section id="competences">
   <div class="sec-head"><h2 class="big" data-i18n="sec.skills">Compétences</h2></div>
   <div class="skills" id="skills"></div>
+  <p class="langs reveal"><span data-i18n="lang.t">Langues</span> <b id="langs"></b></p>
   <h3 class="cert-title" data-i18n="sec.cert">Certifications et formations en ligne</h3>
   <ul class="certs">
     <li class="reveal"><strong>SAP S/4HANA – Production Planning</strong> <span data-i18n="cert.1">formation en ligne, SAP Learning</span><em>2026</em></li>

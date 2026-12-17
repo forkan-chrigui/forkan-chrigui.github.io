@@ -10,17 +10,16 @@ window.CONFIG = {
 window.UI = {
   fr: {
     "nav.timeline":"Parcours","nav.projects":"Projets","nav.stages":"Stages","nav.skills":"Compétences","nav.contact":"Contact",
-    "hero.hello":"Bonjour, je suis",
-    "hero.lead":"Élève ingénieur en génie mécanique, spécialité productique, à l’ENSIT (Tunis). J’optimise des flux, je dimensionne des installations et je simule des systèmes mécaniques.",
-    "hero.cta1":"Voir les projets","hero.cv":"Télécharger le CV","hero.cta2":"Me contacter",
+    "hero.tag":"Bonjour ! Du modèle à l’atelier.","hero.title":"Voici","hero.open":"ENSIT · Tunis · Génie mécanique, 3GM Productique",
+    "hero.lead":"Je relie la <b>modélisation</b> et la <b>production</b> : optimisation (PLNE, CP), méthodes Lean et simulation 3D, <b>du calcul jusqu’à l’atelier</b>.",
+    "hero.cta1":"Voir les projets","hero.cv":"Voir le CV","hero.cta2":"Me contacter",
     "sec.interests":"Domaines d’intérêt","sec.good":"Ce que je fais de mieux",
     "stat.1":"solutions de Pareto calculées en moins de 90 s (logistique inverse)",
     "stat.2":"de temps de changement de série grâce au SMED (45 → 30 min)",
     "stat.3":"de ruptures de composants évitées dans la simulation ERP (scénario S7)",
     "sec.timeline":"Parcours","sec.timeline.sub":"De la première année d’ingénieur à aujourd’hui, à l’ENSIT.",
     "lang.t":"Langues",
-    "sec.projects":"Projets","sec.projects.sub":"Survolez une carte pour la déplier, cliquez pour voir le détail. Le défilement s’arrête quand vous survolez.",
-    "sec.projects.sub.touch":"Faites glisser pour parcourir les projets, touchez une carte pour voir le détail.",
+    "sec.projects":"Projets","sec.projects.sub":"Ouvrez un projet pour découvrir la problématique, l’approche et les résultats.","row.hint":"Survolez pour mettre en pause","row.hint.touch":"Faites glisser pour parcourir",
     "sec.stages":"Stages en entreprise","sec.stages.sub":"Deux expériences de terrain : un stage technicien sur un skid de pompage et un stage d’initiation en poste de transport électrique.",
     "sec.skills":"Compétences","sec.cert":"Certifications et formations en ligne",
     "cert.1":"formation en ligne, SAP Learning","cert.2":"formation en ligne, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
@@ -31,17 +30,16 @@ window.UI = {
   },
   en: {
     "nav.timeline":"Journey","nav.projects":"Projects","nav.stages":"Internships","nav.skills":"Skills","nav.contact":"Contact",
-    "hero.hello":"Hi, I’m",
-    "hero.lead":"Mechanical engineering student specialising in production engineering (productique) at ENSIT (Tunis). I optimise flows, size industrial equipment and simulate mechanical systems.",
-    "hero.cta1":"View projects","hero.cv":"Download CV","hero.cta2":"Contact me",
+    "hero.tag":"Hello! From model to shop floor.","hero.title":"Meet","hero.open":"ENSIT · Tunis · Mechanical engineering, 3GM Production",
+    "hero.lead":"I connect <b>modelling</b> and <b>production</b>: optimisation (MILP, CP), Lean methods and 3D simulation, <b>from calculation to the shop floor</b>.",
+    "hero.cta1":"View projects","hero.cv":"View CV","hero.cta2":"Contact me",
     "sec.interests":"Areas of interest","sec.good":"What I do best",
     "stat.1":"Pareto solutions computed in under 90 s (reverse logistics)",
     "stat.2":"changeover time cut with SMED (45 → 30 min)",
     "stat.3":"component stock-outs avoided in the ERP simulation (scenario S7)",
     "sec.timeline":"Journey","sec.timeline.sub":"From the first engineering year to today, at ENSIT.",
     "lang.t":"Languages",
-    "sec.projects":"Projects","sec.projects.sub":"Hover a card to unfold it, click for details. Scrolling pauses while you hover.",
-    "sec.projects.sub.touch":"Swipe to browse the projects, tap a card for details.",
+    "sec.projects":"Projects","sec.projects.sub":"Open a project to discover the problem, the approach and the results.","row.hint":"Hover to pause","row.hint.touch":"Swipe to browse",
     "sec.stages":"Internships","sec.stages.sub":"Two field experiences: a technician internship on a pumping skid and an introductory internship in an electrical transmission substation.",
     "sec.skills":"Skills","sec.cert":"Certifications and online courses",
     "cert.1":"online course, SAP Learning","cert.2":"online course, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
@@ -54,8 +52,8 @@ window.UI = {
 
 // Phrases qui s’écrivent sous le nom
 window.TYPED = {
-  fr: ["Élève ingénieur en génie mécanique","Spécialité productique","Optimisation et simulation","Lean manufacturing et qualité"],
-  en: ["Mechanical engineering student","Production engineering specialisation","Optimisation and simulation","Lean manufacturing and quality"]
+  fr: ["Élève ingénieur en génie mécanique & productique","Optimisation et recherche opérationnelle","Lean manufacturing et qualité","Simulation et conception 3D"],
+  en: ["Mechanical & production engineering student","Optimisation and operations research","Lean manufacturing and quality","Simulation and 3D design"]
 };
 
 window.INTERESTS = {
