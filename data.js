@@ -57,8 +57,8 @@ window.TYPED = {
 };
 
 window.INTERESTS = {
-  fr: ["Optimisation et recherche opérationnelle","Lean manufacturing","Supply chain et ERP","Simulation numérique et CAO","Robotique industrielle","Qualité et ISO 9001","Maintenance industrielle","Entrepreneuriat"],
-  en: ["Optimisation and operations research","Lean manufacturing","Supply chain and ERP","Numerical simulation and CAD","Industrial robotics","Quality and ISO 9001","Industrial maintenance","Entrepreneurship"]
+  fr: ["Supply chain et ERP","Optimisation et recherche opérationnelle","Lean manufacturing","Simulation numérique et CAO","Robotique industrielle","Qualité et ISO 9001","Maintenance industrielle","Entrepreneuriat"],
+  en: ["Supply chain and ERP","Optimisation and operations research","Lean manufacturing","Numerical simulation and CAD","Industrial robotics","Quality and ISO 9001","Industrial maintenance","Entrepreneurship"]
 };
 
 window.STRENGTHS = {
@@ -104,9 +104,9 @@ window.LANGS = {fr:"Arabe (langue maternelle) · Français (C1) · Anglais (C1)"
 // Compétences : un domaine = un titre + une liste de points
 window.SKILLS = {
   fr: [
+    ["ERP et supply chain",["PDP et MRP","SAP S/4HANA (PP) et SAP MM","ERP Prélude","Gestion des stocks"],"peach"],
     ["Conception et fabrication",["SolidWorks, CATIA V5, Siemens NX","AutoCAD Plant 3D","Analyse fonctionnelle (APTE)","Programmation CN"],"blue"],
     ["Simulation et robotique",["Abaqus (éléments finis)","MATLAB/Simulink","RoboDK, cinématique","Méthodes numériques"],"lav"],
-    ["ERP et supply chain",["PDP et MRP","SAP S/4HANA (PP) et SAP MM","ERP Prélude","Gestion des stocks"],"peach"],
     ["Optimisation",["PLNE, CP (IBM CPLEX, PuLP)","Heuristiques, programmation dynamique","Q-learning","SimPy, AHP"],"mint"],
     ["Informatique et data",["Python, NumPy","SQL, Excel avancé","Git et GitHub","Tests avec pytest"],"blue"],
     ["Lean et qualité",["Kanban, SMED, VSM, Yamazumi","5S, Kaizen, PDCA","SPC, Ishikawa, Pareto, AMDEC","ISO 9001, indicateurs (KPI)"],"mint"],
@@ -114,9 +114,9 @@ window.SKILLS = {
     ["Mécanique et thermique",["Structures, milieux continus","Vibrations","Transfert thermique","Fluides, thermodynamique"],"peach"]
   ],
   en: [
+    ["ERP and supply chain",["Master schedule and MRP","SAP S/4HANA (PP) and SAP MM","Prélude ERP","Inventory management"],"peach"],
     ["Design and manufacturing",["SolidWorks, CATIA V5, Siemens NX","AutoCAD Plant 3D","Functional analysis (APTE)","CNC programming"],"blue"],
     ["Simulation and robotics",["Abaqus (finite elements)","MATLAB/Simulink","RoboDK, kinematics","Numerical methods"],"lav"],
-    ["ERP and supply chain",["Master schedule and MRP","SAP S/4HANA (PP) and SAP MM","Prélude ERP","Inventory management"],"peach"],
     ["Optimisation",["MILP, CP (IBM CPLEX, PuLP)","Heuristics, dynamic programming","Q-learning","SimPy, AHP"],"mint"],
     ["Computing and data",["Python, NumPy","SQL, advanced Excel","Git and GitHub","Testing with pytest"],"blue"],
     ["Lean and quality",["Kanban, SMED, VSM, Yamazumi","5S, Kaizen, PDCA","SPC, Ishikawa, Pareto, FMEA","ISO 9001, KPIs"],"mint"],

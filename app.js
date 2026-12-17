@@ -5,7 +5,8 @@
   var $ = function(s){return document.querySelector(s)};
   var T = function(k){return (UI[lang]&&UI[lang][k])||k};
   var esc = function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-  var MAIN = PROJECTS.filter(function(p){return p.cat!=='stage'});
+  var FIRST = ['erp','logistique-inverse'];
+  var MAIN = PROJECTS.filter(function(p){return p.cat!=='stage'}).sort(function(a,b){var i=FIRST.indexOf(a.id), j=FIRST.indexOf(b.id); i=i<0?99:i; j=j<0?99:j; return i-j;});
   var STAGES = PROJECTS.filter(function(p){return p.cat==='stage'});
 
   /* ---------- ciel étoilé + réseau ---------- */
