@@ -11,7 +11,7 @@
   /* ---------- ciel étoilé + réseau ---------- */
   (function sky(){
     var c = $('#sky'), x = c.getContext('2d'), W, H, stars = [], nodes = [], mouse = {x:-999,y:-999}, shoot = null, nextShoot = 3000, dpr = Math.min(window.devicePixelRatio||1,2);
-    var cols = ['255,255,255','190,220,255','220,205,255','255,235,200'];
+    var cols = ['255,255,255','165,200,255','255,205,150','255,190,215'];
     function size(){
       W = window.innerWidth; H = window.innerHeight;
       c.width = W*dpr; c.height = H*dpr; x.setTransform(dpr,0,0,dpr,0,0);
@@ -37,11 +37,11 @@
         if (!reduced){ p.x += p.vx; p.y += p.vy; if (p.x<0||p.x>W) p.vx*=-1; if (p.y<0||p.y>H) p.vy*=-1; }
         for (j=i+1;j<nodes.length;j++){
           var q = nodes[j], dx = p.x-q.x, dy = p.y-q.y, d = Math.sqrt(dx*dx+dy*dy);
-          if (d < 150){ x.strokeStyle = 'rgba(106,169,245,'+((1-d/150)*.28).toFixed(3)+')'; x.lineWidth = 1; x.beginPath(); x.moveTo(p.x,p.y); x.lineTo(q.x,q.y); x.stroke(); }
+          if (d < 150){ x.strokeStyle = 'rgba(240,140,175,'+((1-d/150)*.26).toFixed(3)+')'; x.lineWidth = 1; x.beginPath(); x.moveTo(p.x,p.y); x.lineTo(q.x,q.y); x.stroke(); }
         }
         var mx = p.x-mouse.x, my = p.y-mouse.y, md = Math.sqrt(mx*mx+my*my);
-        if (md < 190){ x.strokeStyle = 'rgba(150,200,255,'+((1-md/190)*.5).toFixed(3)+')'; x.beginPath(); x.moveTo(p.x,p.y); x.lineTo(mouse.x,mouse.y); x.stroke(); }
-        x.fillStyle = 'rgba(150,200,255,.75)'; x.beginPath(); x.arc(p.x, p.y, 1.7, 0, 6.283); x.fill();
+        if (md < 190){ x.strokeStyle = 'rgba(255,170,205,'+((1-md/190)*.5).toFixed(3)+')'; x.beginPath(); x.moveTo(p.x,p.y); x.lineTo(mouse.x,mouse.y); x.stroke(); }
+        x.fillStyle = 'rgba(255,175,205,.75)'; x.beginPath(); x.arc(p.x, p.y, 1.7, 0, 6.283); x.fill();
       }
       if (!reduced){
         if (!shoot && t > nextShoot){ shoot = {x:Math.random()*W*.8+W*.1, y:Math.random()*H*.4, vx:7+Math.random()*4, vy:3+Math.random()*2, life:1}; nextShoot = t + 6000 + Math.random()*6000; }
