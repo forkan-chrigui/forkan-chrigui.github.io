@@ -6,7 +6,7 @@
   --h:'Inter',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif;--m:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:70px}
+html{overflow-x:clip;overflow-anchor:none;scroll-behavior:smooth;scroll-padding-top:70px}
 body{overflow-x:clip;font-family:var(--b);color:var(--ink);background:radial-gradient(520px 420px at 22% 62%,rgba(255,255,255,.16) 0%,transparent 70%),radial-gradient(900px 760px at 20% 58%,rgba(214,52,92,.34) 0%,rgba(150,30,70,.18) 45%,transparent 72%),radial-gradient(1000px 800px at 6% 20%,rgba(70,110,160,.30) 0%,transparent 66%),radial-gradient(900px 700px at 62% 80%,rgba(60,90,140,.22) 0%,transparent 66%),radial-gradient(800px 600px at 96% 8%,rgba(60,50,120,.25) 0%,transparent 60%),var(--bg);background-attachment:fixed;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{max-width:100%;display:block}
@@ -110,8 +110,8 @@ h2.big{font-family:var(--h);font-size:clamp(36px,5vw,60px);font-weight:800;lette
 .arrow{width:46px;height:46px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:.2s}
 .arrow:hover{background:var(--blue-d);border-color:var(--blue)}
 .rowwrap{overflow-x:clip;position:relative;max-width:none!important;margin:0 calc(-1*clamp(16px,4vw,48px))!important}
-.row{display:flex;align-items:flex-start;gap:20px;overflow-x:auto;overflow-y:hidden;padding:10px max(clamp(16px,4vw,48px),calc((100vw - var(--max))/2)) 30px;height:500px;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
-.row::-webkit-scrollbar{display:none}
+.row{overflow:hidden;height:470px;cursor:grab;touch-action:pan-y}
+.track{position:relative;display:flex;align-items:flex-start;gap:20px;width:max-content;padding:10px max(clamp(16px,4vw,48px),calc((100vw - var(--max))/2)) 30px;will-change:transform;backface-visibility:hidden}
 .row.drag{cursor:grabbing;user-select:none}
 .rowwrap::before,.rowwrap::after{content:"";position:absolute;top:0;bottom:0;width:50px;z-index:2;pointer-events:none}
 .rowwrap::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
@@ -119,13 +119,13 @@ h2.big{font-family:var(--h);font-size:clamp(36px,5vw,60px);font-weight:800;lette
 
 .card{--deep:var(--blue);position:relative;flex:none;width:270px;height:390px;display:block;text-align:left;font:inherit;color:inherit;padding:0;border-radius:20px;overflow:hidden;background:#070C18;border:1px solid var(--line);cursor:pointer;transition:width .45s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1),transform .35s,box-shadow .35s,border-color .35s}
 .c-opt{--deep:var(--blue)}.c-prod{--deep:var(--mint)}.c-sim{--deep:var(--lav)}.c-ent{--deep:var(--peach)}.c-stage{--deep:var(--rose)}
-.card:hover,.card:focus-visible{width:400px;height:440px;transform:translateY(-8px);border-color:var(--deep);box-shadow:0 22px 56px rgba(0,0,0,.6),0 0 40px -8px var(--deep);outline:none;z-index:3}
+.card:hover,.card:focus-visible{width:320px;height:410px;transform:none;border-color:var(--deep);box-shadow:0 14px 36px rgba(0,0,0,.55),0 0 28px -10px var(--deep);outline:none;z-index:3}
 .card .thumb{position:absolute;inset:0;background:#070C18;overflow:hidden}
 .card .thumb:not(.chart):not(.noimg)::before{content:"";position:absolute;inset:-24px;background:var(--im) center/cover;filter:blur(22px) brightness(.62) saturate(1.3)}
 .card .thumb img{position:absolute;top:0;left:0;width:100%;height:240px;object-fit:contain;transition:transform .7s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1)}
 .card .thumb.chart img{padding:16px 10px 0;filter:invert(.93) hue-rotate(180deg) saturate(1.2) brightness(1.3) contrast(1.1)}
 .card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,12,24,0) 46%,rgba(7,12,24,.88) 63%,#070C18 78%);pointer-events:none}
-.card:hover .thumb img{height:200px}
+.card:hover .thumb img{height:170px}
 .thumb.noimg{display:flex;align-items:center;justify-content:center;padding-bottom:36%;background:linear-gradient(135deg,#5A2040,#2C4F85);color:#fff;font-weight:800;font-size:48px;text-align:center;line-height:1.1}
 .thumb.noimg small{font-size:20px;font-weight:500;opacity:.8}
 .card .body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 20px 20px;display:flex;flex-direction:column;gap:8px}
@@ -133,7 +133,9 @@ h2.big{font-family:var(--h);font-size:clamp(36px,5vw,60px);font-weight:800;lette
 .card h3{font-size:21px;text-shadow:0 1px 10px rgba(0,0,0,.6);font-weight:800;line-height:1.12;letter-spacing:-.03em;color:#fff}
 .card .fig{font-weight:600;color:var(--deep);font-size:13.5px}
 .card .more{opacity:0;max-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;transition:opacity .35s .1s,max-height .45s}
-.card:hover .more,.card:focus-visible .more{opacity:1;max-height:150px}
+.card:hover .more,.card:focus-visible .more{opacity:1;max-height:110px}
+.card:hover .tg,.card:focus-visible .tg{display:none}
+.card:hover .sum,.card:focus-visible .sum{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
 .card .sum{color:#C2CCE2;font-size:13.5px;line-height:1.55}
 .card .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .card .tg span{font-family:var(--m);font-size:11px;border:1px solid var(--line);padding:3px 9px;color:var(--ink2)}
@@ -229,3 +231,16 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
   .reveal,.tl{opacity:1;transform:none}
 }
+
+/* Stages : section fixe (aucun agrandissement ni déplacement au survol) */
+#row2{height:auto;min-height:0;overflow:visible;cursor:default}
+#row2 .track{padding-bottom:10px}
+#row2 .card,#row2 .card:hover,#row2 .card:focus-visible{width:340px;height:430px;transform:none;box-shadow:none;z-index:auto;cursor:pointer}
+#row2 .card:hover,#row2 .card:focus-visible{border-color:var(--deep)}
+#row2 .card .more{opacity:1;max-height:none}
+#row2 .card .sum{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px}
+#row2 .card .tg{display:none}
+#row2 .card .go{opacity:1;max-height:30px}
+#row2 .card:hover .thumb img{transform:none;height:200px}
+#row2 .card .thumb img{height:200px}
+@media (max-width:900px){#row2 .card,#row2 .card:hover{width:min(340px,80vw)}}
