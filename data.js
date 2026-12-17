@@ -9,73 +9,121 @@ window.CONFIG = {
 
 window.UI = {
   fr: {
-    "nav.projects":"Projets","nav.stages":"Stages","nav.skills":"Compétences","nav.education":"Parcours","nav.contact":"Contact",
-    "hero.eyebrow":"Portfolio d’ingénieur · 2026",
-    "hero.lead":"Élève ingénieur en génie mécanique, productique et supply chain à l’ENSIT (Tunis). J’optimise des flux, je dimensionne des installations et je simule des systèmes mécaniques.",
+    "nav.timeline":"Parcours","nav.projects":"Projets","nav.stages":"Stages","nav.skills":"Compétences","nav.contact":"Contact",
+    "hero.hello":"Bonjour, je suis",
+    "hero.lead":"Élève ingénieur en génie mécanique, spécialité productique, à l’ENSIT (Tunis). J’optimise des flux, je dimensionne des installations et je simule des systèmes mécaniques.",
     "hero.cta1":"Voir les projets","hero.cv":"Télécharger le CV","hero.cta2":"Me contacter",
-    "tag.opt":"Optimisation","tag.prod":"Production et lean","tag.sim":"Simulation et CAO","tag.erp":"ERP et supply chain","tag.ent":"Entrepreneuriat",
+    "sec.interests":"Domaines d’intérêt","sec.good":"Ce que je fais de mieux",
     "stat.1":"solutions de Pareto calculées en moins de 90 s (logistique inverse)",
     "stat.2":"de temps de changement de série grâce au SMED (45 → 30 min)",
     "stat.3":"de ruptures de composants évitées dans la simulation ERP (scénario S7)",
-    "sec.projects":"Projets","sec.projects.sub":"Chaque projet présente la question, la méthode et le résultat chiffré tiré du rapport.",
+    "sec.timeline":"Parcours","sec.timeline.sub":"De la première année d’ingénieur à aujourd’hui, à l’ENSIT.",
+    "lang.t":"Langues",
+    "sec.projects":"Projets","sec.projects.sub":"Survolez une carte pour la déplier, cliquez pour voir le détail. Le défilement s’arrête quand vous survolez.",
+    "sec.projects.sub.touch":"Faites glisser pour parcourir les projets, touchez une carte pour voir le détail.",
     "sec.stages":"Stages en entreprise","sec.stages.sub":"Deux expériences de terrain : un stage technicien sur un skid de pompage et un stage d’initiation en poste de transport électrique.",
     "sec.skills":"Compétences","sec.cert":"Certifications et formations en ligne",
     "cert.1":"formation en ligne, SAP Learning","cert.2":"formation en ligne, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
-    "sec.education":"Parcours",
-    "edu.1.t":"Cycle ingénieur, Génie Mécanique, 3GM Productique",
-    "edu.2.t":"Cycle ingénieur, Génie Mécanique, 1re et 2e années",
-    "edu.2.d":"Projets de fin d’année, stage d’initiation, TP de CAO, de robotique et de procédés.",
-    "lang.t":"Langues","lang.v":"Arabe (langue maternelle) · Français (C1) · Anglais (C1)",
     "sec.contact":"Contact","sec.contact.sub":"Les codes de mes projets d’optimisation sont publiés sur GitHub.",
     "foot":"Portfolio d’ingénieur, ENSIT","foot.top":"Haut de page ↑",
-    "all":"Tous","detail":"Voir le détail","source":"Source","close":"Fermer",
+    "detail":"Voir le détail","source":"Source","prev":"Précédent","next":"Suivant",
     "cat.opt":"Optimisation","cat.prod":"Production et qualité","cat.sim":"Simulation et CAO","cat.ent":"Entrepreneuriat","cat.stage":"Stage"
   },
   en: {
-    "nav.projects":"Projects","nav.stages":"Internships","nav.skills":"Skills","nav.education":"Education","nav.contact":"Contact",
-    "hero.eyebrow":"Engineer’s portfolio · 2026",
-    "hero.lead":"Mechanical, production and supply chain engineering student at ENSIT (Tunis). I optimise flows, size industrial equipment and simulate mechanical systems.",
+    "nav.timeline":"Journey","nav.projects":"Projects","nav.stages":"Internships","nav.skills":"Skills","nav.contact":"Contact",
+    "hero.hello":"Hi, I’m",
+    "hero.lead":"Mechanical engineering student specialising in production engineering (productique) at ENSIT (Tunis). I optimise flows, size industrial equipment and simulate mechanical systems.",
     "hero.cta1":"View projects","hero.cv":"Download CV","hero.cta2":"Contact me",
-    "tag.opt":"Optimisation","tag.prod":"Production and lean","tag.sim":"Simulation and CAD","tag.erp":"ERP and supply chain","tag.ent":"Entrepreneurship",
+    "sec.interests":"Areas of interest","sec.good":"What I do best",
     "stat.1":"Pareto solutions computed in under 90 s (reverse logistics)",
     "stat.2":"changeover time cut with SMED (45 → 30 min)",
     "stat.3":"component stock-outs avoided in the ERP simulation (scenario S7)",
-    "sec.projects":"Projects","sec.projects.sub":"Each project shows the question, the method and the key figure taken from its report.",
+    "sec.timeline":"Journey","sec.timeline.sub":"From the first engineering year to today, at ENSIT.",
+    "lang.t":"Languages",
+    "sec.projects":"Projects","sec.projects.sub":"Hover a card to unfold it, click for details. Scrolling pauses while you hover.",
+    "sec.projects.sub.touch":"Swipe to browse the projects, tap a card for details.",
     "sec.stages":"Internships","sec.stages.sub":"Two field experiences: a technician internship on a pumping skid and an introductory internship in an electrical transmission substation.",
     "sec.skills":"Skills","sec.cert":"Certifications and online courses",
     "cert.1":"online course, SAP Learning","cert.2":"online course, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
-    "sec.education":"Education",
-    "edu.1.t":"Engineering degree, Mechanical Engineering, 3GM Production",
-    "edu.2.t":"Engineering degree, Mechanical Engineering, years 1 and 2",
-    "edu.2.d":"End-of-year projects, introductory internship, CAD, robotics and manufacturing-process labs.",
-    "lang.t":"Languages","lang.v":"Arabic (native) · French (C1) · English (C1)",
     "sec.contact":"Contact","sec.contact.sub":"The code of my optimisation projects is published on GitHub.",
     "foot":"Engineer’s portfolio, ENSIT","foot.top":"Back to top ↑",
-    "all":"All","detail":"See details","source":"Source","close":"Close",
+    "detail":"See details","source":"Source","prev":"Previous","next":"Next",
     "cat.opt":"Optimisation","cat.prod":"Production and quality","cat.sim":"Simulation and CAD","cat.ent":"Entrepreneurship","cat.stage":"Internship"
   }
 };
 
-window.SKILLS = {
+// Phrases qui s’écrivent sous le nom
+window.TYPED = {
+  fr: ["Élève ingénieur en génie mécanique","Spécialité productique","Optimisation et simulation","Lean manufacturing et qualité"],
+  en: ["Mechanical engineering student","Production engineering specialisation","Optimisation and simulation","Lean manufacturing and quality"]
+};
+
+window.INTERESTS = {
+  fr: ["Optimisation et recherche opérationnelle","Lean manufacturing","Supply chain et ERP","Simulation numérique et CAO","Robotique industrielle","Qualité et ISO 9001","Maintenance industrielle","Entrepreneuriat"],
+  en: ["Optimisation and operations research","Lean manufacturing","Supply chain and ERP","Numerical simulation and CAD","Industrial robotics","Quality and ISO 9001","Industrial maintenance","Entrepreneurship"]
+};
+
+window.STRENGTHS = {
   fr: [
-    ["Conception et fabrication","SolidWorks, CATIA V5, Siemens NX, AutoCAD Plant 3D, APTE, programmation CN"],
-    ["Simulation et robotique","Abaqus (éléments finis), MATLAB/Simulink, RoboDK, cinématique, méthodes numériques"],
-    ["ERP et supply chain","PDP, MRP, SAP S/4HANA (PP), SAP MM, ERP Prélude, gestion des stocks"],
-    ["Optimisation","PLNE, CP (IBM CPLEX, PuLP), heuristiques, programmation dynamique, Q-learning, SimPy, AHP"],
-    ["Informatique et data","Python, NumPy, SQL, Excel avancé, Git/GitHub, pytest"],
-    ["Lean et qualité","Kanban, SMED, VSM, Yamazumi, 5S, Kaizen, PDCA, SPC, Ishikawa, Pareto, AMDEC, ISO 9001, KPI"],
-    ["Maintenance et électrique","Maintenance préventive, GMAO, métrologie, capteurs, électrotechnique, instrumentation, protections électriques, ATEX"],
-    ["Mécanique et thermique","Structures, milieux continus, vibrations, transfert thermique, fluides, thermodynamique"]
+    ["Modéliser et optimiser","PLNE, programmation par contraintes et Python : 15 solutions de Pareto en moins de 90 s."],
+    ["Améliorer un flux de production","SMED, VSM et simulation : changement de série ramené de 45 à 30 minutes."],
+    ["Dimensionner une installation","Skid de pompage chez SNDP AGIL : pompe, moteur de 18,5 kW, instrumentation et sécurité."],
+    ["Concevoir et simuler en 3D","CATIA V5, Abaqus et RoboDK, du plan au modèle validé."]
   ],
   en: [
-    ["Design and manufacturing","SolidWorks, CATIA V5, Siemens NX, AutoCAD Plant 3D, APTE, CNC programming"],
-    ["Simulation and robotics","Abaqus (finite elements), MATLAB/Simulink, RoboDK, kinematics, numerical methods"],
-    ["ERP and supply chain","Master production schedule, MRP, SAP S/4HANA (PP), SAP MM, Prélude ERP, inventory management"],
-    ["Optimisation","MILP, CP (IBM CPLEX, PuLP), heuristics, dynamic programming, Q-learning, SimPy, AHP"],
-    ["Computing and data","Python, NumPy, SQL, advanced Excel, Git/GitHub, pytest"],
-    ["Lean and quality","Kanban, SMED, VSM, Yamazumi, 5S, Kaizen, PDCA, SPC, Ishikawa, Pareto, FMEA, ISO 9001, KPIs"],
-    ["Maintenance and electrical","Preventive maintenance, CMMS, metrology, sensors, electrical engineering, instrumentation, electrical protection, ATEX"],
-    ["Mechanics and thermal","Structures, continuum mechanics, vibrations, heat transfer, fluids, thermodynamics"]
+    ["Model and optimise","MILP, constraint programming and Python: 15 Pareto solutions in under 90 s."],
+    ["Improve a production flow","SMED, VSM and simulation: changeover cut from 45 to 30 minutes."],
+    ["Size an installation","Pumping skid at SNDP AGIL: pump, 18.5 kW motor, instrumentation and safety."],
+    ["Design and simulate in 3D","CATIA V5, Abaqus and RoboDK, from drawing to validated model."]
+  ]
+};
+
+window.TIMELINE = {
+  fr: [
+    {when:"2023 – 2024", title:"1re année, cycle ingénieur en génie mécanique", school:"ENSIT",
+     desc:"Premier projet de fin d’année : mise en place d’un système qualité ISO 9001 pour une entreprise fictive de jus de fraise.", go:"iso"},
+    {when:"2024 – 2025", title:"2e année, génie mécanique", school:"ENSIT",
+     desc:"Stage d’initiation à la STEG, tamis de sable vibrant, simulation d’usinage CNC, flow shop (CP, PLNE, Q-learning) et certification ISO 9001:2015.", go:"flowshop"},
+    {when:"2025 – 2026", title:"Génie mécanique, 3GM Productique", school:"ENSIT",
+     desc:"SMED, forgeage et moulage sous CATIA, robot sous RoboDK, plaques acier-aluminium sous Abaqus, ERP Prélude, puis stage technicien chez SNDP AGIL (juin–juillet 2026).", go:"sndp"},
+    {when:"2026 – 2027", title:"Projets en cours et récents", school:"ENSIT",
+     desc:"Logistique inverse (front de Pareto), business plan AquaCatch pour le cours Création d’Entreprise, formations SAP S/4HANA et SAP MM.", go:"aquacatch"}
+  ],
+  en: [
+    {when:"2023 – 2024", title:"1st year, mechanical engineering degree", school:"ENSIT",
+     desc:"First end-of-year project: setting up an ISO 9001 quality system for a fictional strawberry-juice company.", go:"iso"},
+    {when:"2024 – 2025", title:"2nd year, mechanical engineering", school:"ENSIT",
+     desc:"Introductory internship at STEG, vibrating sand sieve, CNC machining simulation, flow shop (CP, MILP, Q-learning) and ISO 9001:2015 certification.", go:"flowshop"},
+    {when:"2025 – 2026", title:"Mechanical engineering, 3GM Production", school:"ENSIT",
+     desc:"SMED, forging and casting in CATIA, robot in RoboDK, steel-aluminium plates in Abaqus, Prélude ERP, then a technician internship at SNDP AGIL (June–July 2026).", go:"sndp"},
+    {when:"2026 – 2027", title:"Current and recent projects", school:"ENSIT",
+     desc:"Reverse logistics (Pareto front), AquaCatch business plan for the Business Creation course, SAP S/4HANA and SAP MM courses.", go:"aquacatch"}
+  ]
+};
+
+window.LANGS = {fr:"Arabe (langue maternelle) · Français (C1) · Anglais (C1)", en:"Arabic (native) · French (C1) · English (C1)"};
+
+// Compétences : un domaine = un titre + une liste de points
+window.SKILLS = {
+  fr: [
+    ["Conception et fabrication",["SolidWorks, CATIA V5, Siemens NX","AutoCAD Plant 3D","Analyse fonctionnelle (APTE)","Programmation CN"],"blue"],
+    ["Simulation et robotique",["Abaqus (éléments finis)","MATLAB/Simulink","RoboDK, cinématique","Méthodes numériques"],"lav"],
+    ["ERP et supply chain",["PDP et MRP","SAP S/4HANA (PP) et SAP MM","ERP Prélude","Gestion des stocks"],"peach"],
+    ["Optimisation",["PLNE, CP (IBM CPLEX, PuLP)","Heuristiques, programmation dynamique","Q-learning","SimPy, AHP"],"mint"],
+    ["Informatique et data",["Python, NumPy","SQL, Excel avancé","Git et GitHub","Tests avec pytest"],"blue"],
+    ["Lean et qualité",["Kanban, SMED, VSM, Yamazumi","5S, Kaizen, PDCA","SPC, Ishikawa, Pareto, AMDEC","ISO 9001, indicateurs (KPI)"],"mint"],
+    ["Maintenance et électrique",["Maintenance préventive, GMAO","Métrologie, capteurs","Électrotechnique, instrumentation","Protections électriques, ATEX"],"rose"],
+    ["Mécanique et thermique",["Structures, milieux continus","Vibrations","Transfert thermique","Fluides, thermodynamique"],"peach"]
+  ],
+  en: [
+    ["Design and manufacturing",["SolidWorks, CATIA V5, Siemens NX","AutoCAD Plant 3D","Functional analysis (APTE)","CNC programming"],"blue"],
+    ["Simulation and robotics",["Abaqus (finite elements)","MATLAB/Simulink","RoboDK, kinematics","Numerical methods"],"lav"],
+    ["ERP and supply chain",["Master schedule and MRP","SAP S/4HANA (PP) and SAP MM","Prélude ERP","Inventory management"],"peach"],
+    ["Optimisation",["MILP, CP (IBM CPLEX, PuLP)","Heuristics, dynamic programming","Q-learning","SimPy, AHP"],"mint"],
+    ["Computing and data",["Python, NumPy","SQL, advanced Excel","Git and GitHub","Testing with pytest"],"blue"],
+    ["Lean and quality",["Kanban, SMED, VSM, Yamazumi","5S, Kaizen, PDCA","SPC, Ishikawa, Pareto, FMEA","ISO 9001, KPIs"],"mint"],
+    ["Maintenance and electrical",["Preventive maintenance, CMMS","Metrology, sensors","Electrical engineering, instrumentation","Electrical protection, ATEX"],"rose"],
+    ["Mechanics and thermal",["Structures, continuum mechanics","Vibrations","Heat transfer","Fluids, thermodynamics"],"peach"]
   ]
 };
 
