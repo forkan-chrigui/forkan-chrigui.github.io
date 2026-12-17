@@ -121,15 +121,16 @@ h2.big{font-family:var(--h);font-size:clamp(36px,5vw,60px);font-weight:800;lette
 .c-opt{--deep:var(--blue)}.c-prod{--deep:var(--mint)}.c-sim{--deep:var(--lav)}.c-ent{--deep:var(--peach)}.c-stage{--deep:var(--rose)}
 .card:hover,.card:focus-visible{width:400px;height:440px;transform:translateY(-8px);border-color:var(--deep);box-shadow:0 22px 56px rgba(0,0,0,.6),0 0 40px -8px var(--deep);outline:none;z-index:3}
 .card .thumb{position:absolute;inset:0;background:#070C18;overflow:hidden}
-.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.card .thumb.chart img{height:66%;object-fit:contain;padding:22px 16px 0;filter:invert(.93) hue-rotate(180deg) saturate(1.2) brightness(1.25)}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,12,24,0) 30%,rgba(7,12,24,.8) 55%,#070C18 76%);pointer-events:none}
-.card:hover .thumb img{transform:scale(1.06)}
+.card .thumb:not(.chart):not(.noimg)::before{content:"";position:absolute;inset:-24px;background:var(--im) center/cover;filter:blur(22px) brightness(.62) saturate(1.3)}
+.card .thumb img{position:absolute;top:0;left:0;width:100%;height:240px;object-fit:contain;transition:transform .7s cubic-bezier(.2,.7,.2,1),height .45s cubic-bezier(.2,.7,.2,1)}
+.card .thumb.chart img{padding:16px 10px 0;filter:invert(.93) hue-rotate(180deg) saturate(1.2) brightness(1.3) contrast(1.1)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,12,24,0) 46%,rgba(7,12,24,.88) 63%,#070C18 78%);pointer-events:none}
+.card:hover .thumb img{height:200px}
 .thumb.noimg{display:flex;align-items:center;justify-content:center;padding-bottom:36%;background:linear-gradient(135deg,#5A2040,#2C4F85);color:#fff;font-weight:800;font-size:48px;text-align:center;line-height:1.1}
 .thumb.noimg small{font-size:20px;font-weight:500;opacity:.8}
 .card .body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 20px 20px;display:flex;flex-direction:column;gap:8px}
 .kick{color:var(--deep);font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
-.card h3{font-size:20px;font-weight:800;line-height:1.12;letter-spacing:-.03em;color:#fff}
+.card h3{font-size:21px;text-shadow:0 1px 10px rgba(0,0,0,.6);font-weight:800;line-height:1.12;letter-spacing:-.03em;color:#fff}
 .card .fig{font-weight:600;color:var(--deep);font-size:13.5px}
 .card .more{opacity:0;max-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;transition:opacity .35s .1s,max-height .45s}
 .card:hover .more,.card:focus-visible .more{opacity:1;max-height:150px}
