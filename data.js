@@ -3,8 +3,8 @@
 // Chaque champ existe en français (fr) et en anglais (en).
 // ---------------------------------------------------------------
 window.CONFIG = {
-  email: "",      // ex. "prenom.nom@gmail.com" : le bouton e-mail apparaît si rempli
-  linkedin: ""    // ex. "https://www.linkedin.com/in/votre-profil" : le bouton apparaît si rempli
+  email: "forkanchrigui5@gmail.com",      // ex. "prenom.nom@gmail.com" : le bouton e-mail apparaît si rempli
+  linkedin: "https://www.linkedin.com/in/forkan-chrigui-7796b8287/"    // ex. "https://www.linkedin.com/in/votre-profil" : le bouton apparaît si rempli
 };
 
 window.UI = {
@@ -23,7 +23,7 @@ window.UI = {
     "sec.stages":"Stages en entreprise","sec.stages.sub":"Deux expériences de terrain : un stage technicien sur un skid de pompage et un stage d’initiation en poste de transport électrique.",
     "sec.skills":"Compétences","sec.cert":"Certifications et formations en ligne",
     "cert.1":"formation en ligne, SAP Learning","cert.2":"formation en ligne, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
-    "sec.contact":"Contact","sec.contact.sub":"Les codes de mes projets d’optimisation sont publiés sur GitHub.",
+    "sec.contact":"Contact","sec.contact.sub":"Un stage, un PFE ou une question sur un projet ? Écrivez-moi : je réponds volontiers.",
     "foot":"Portfolio d’ingénieur, ENSIT","foot.top":"Haut de page ↑",
     "detail":"Voir le détail","source":"Source","prev":"Précédent","next":"Suivant",
     "cat.opt":"Optimisation","cat.prod":"Production et qualité","cat.sim":"Simulation et CAO","cat.ent":"Entrepreneuriat","cat.stage":"Stage"
@@ -43,7 +43,7 @@ window.UI = {
     "sec.stages":"Internships","sec.stages.sub":"Two field experiences: a technician internship on a pumping skid and an introductory internship in an electrical transmission substation.",
     "sec.skills":"Skills","sec.cert":"Certifications and online courses",
     "cert.1":"online course, SAP Learning","cert.2":"online course, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
-    "sec.contact":"Contact","sec.contact.sub":"The code of my optimisation projects is published on GitHub.",
+    "sec.contact":"Contact","sec.contact.sub":"An internship, a final-year project or a question about a project? Write to me, I’m happy to answer.",
     "foot":"Engineer’s portfolio, ENSIT","foot.top":"Back to top ↑",
     "detail":"See details","source":"Source","prev":"Previous","next":"Next",
     "cat.opt":"Optimisation","cat.prod":"Production and quality","cat.sim":"Simulation and CAD","cat.ent":"Entrepreneurship","cat.stage":"Internship"
