@@ -11,7 +11,7 @@ window.UI = {
   fr: {
     "nav.timeline":"Parcours","nav.projects":"Projets","nav.stages":"Stages","nav.skills":"Compétences","nav.contact":"Contact",
     "hero.tag":"Bonjour ! Du modèle à l’atelier.","hero.title":"Voici","hero.open":"ENSIT · Tunis · Génie mécanique, 3GM Productique",
-    "hero.lead":"Élève ingénieure en génie industriel : <b>Lean Management</b>, <b>planification et ordonnancement</b>, <b>optimisation des processus industriels</b> et <b>gestion de production</b>, <b>du calcul jusqu’à l’atelier</b>.","hero.avail":"À la recherche d’un PFE de 4 à 6 mois à partir de février 2027","contact.cv":"Télécharger le CV",
+    "hero.lead":"Élève ingénieure en dernière année de génie mécanique, spécialité productique : <b>Lean Management</b>, <b>planification et ordonnancement</b>, <b>optimisation des processus industriels</b> et <b>gestion de production</b>, <b>du calcul jusqu’à l’atelier</b>.","hero.avail":"À la recherche d’un PFE de 4 à 6 mois à partir de février 2027","contact.cv":"Télécharger le CV",
     "hero.cta1":"Voir les projets","hero.cv":"Voir le CV","hero.cta2":"Me contacter",
     "sec.interests":"Domaines d’intérêt","sec.good":"Ce que je fais de mieux",
     "sec.timeline":"Parcours","sec.timeline.sub":"De la première année d’ingénieur à aujourd’hui, à l’ENSIT.",
@@ -28,7 +28,7 @@ window.UI = {
   en: {
     "nav.timeline":"Journey","nav.projects":"Projects","nav.stages":"Internships","nav.skills":"Skills","nav.contact":"Contact",
     "hero.tag":"Hello! From model to shop floor.","hero.title":"Meet","hero.open":"ENSIT · Tunis · Mechanical engineering, 3GM Production",
-    "hero.lead":"Industrial engineering student: <b>Lean Management</b>, <b>planning and scheduling</b>, <b>industrial process optimisation</b> and <b>production management</b>, <b>from calculation to the shop floor</b>.","hero.avail":"Looking for a 4 to 6-month final-year project (PFE) starting February 2027","contact.cv":"Download CV",
+    "hero.lead":"Final-year mechanical engineering student, production specialisation: <b>Lean Management</b>, <b>planning and scheduling</b>, <b>industrial process optimisation</b> and <b>production management</b>, <b>from calculation to the shop floor</b>.","hero.avail":"Looking for a 4 to 6-month final-year project (PFE) starting February 2027","contact.cv":"Download CV",
     "hero.cta1":"View projects","hero.cv":"View CV","hero.cta2":"Contact me",
     "sec.interests":"Areas of interest","sec.good":"What I do best",
     "sec.timeline":"Journey","sec.timeline.sub":"From the first engineering year to today, at ENSIT.",
@@ -46,8 +46,8 @@ window.UI = {
 
 // Phrases qui s’écrivent sous le nom
 window.TYPED = {
-  fr: ["Élève ingénieure en génie industriel","Lean Management et gestion de production","Planification et ordonnancement","Optimisation des processus industriels"],
-  en: ["Industrial engineering student","Lean Management and production management","Planning and scheduling","Industrial process optimisation"]
+  fr: ["Élève ingénieure en génie mécanique, spécialité productique","Lean Management et gestion de production","Planification et ordonnancement","Optimisation des processus industriels"],
+  en: ["Mechanical engineering student, production specialisation","Lean Management and production management","Planning and scheduling","Industrial process optimisation"]
 };
 
 window.INTERESTS = {
