@@ -84,7 +84,7 @@
   function restartTyping(){ clearTimeout(typeTimer); lockEyebrow(); typeIdx = 0; typeCh = 0; typeDel = false; typeLoop(); }
 
   /* ---------- rendu ---------- */
-  var LIGHTIMG = /^(chart-|sndp-|iso-carto|tamis-3d)/;
+  var LIGHTIMG = /^(chart-|sndp-synoptique|iso-carto)/;
   function thumbHtml(p, cls){
     return p.img
       ? '<div class="thumb'+(cls||'')+(LIGHTIMG.test(p.img)?' chart':'')+'" style="--im:url(\''+p.img+'\')"><img src="'+p.img+'" alt="'+esc(p.alt?p.alt[lang]:p.title[lang])+'" loading="lazy" draggable="false"></div>'
@@ -224,14 +224,34 @@
   /* ---------- fiche détail ---------- */
   function openProject(id){
     var p = PROJECTS.filter(function(x){return x.id===id})[0]; if(!p) return;
-    var img = p.img ? '<div class="dl-img"><img src="'+p.img+'" alt="'+esc(p.alt?p.alt[lang]:p.title[lang])+'"></div>' : '';
-    var gal = (p.gallery&&p.gallery.length) ? '<div class="gal">'+p.gallery.map(function(g){return '<img src="'+g+'" alt="" loading="lazy">'}).join('')+'</div>' : '';
-    $('#dlg-body').innerHTML = img+
-      '<div class="dl-body c-'+p.cat+'"><div class="meta"><span class="cat">'+T('cat.'+p.cat)+'</span><span>'+esc(p.period)+'</span></div>'+
-      '<h3 id="dlg-title">'+esc(p.title[lang])+'</h3><p class="fig">'+esc(p.fig[lang])+'</p>'+
-      '<ul>'+p.more[lang].map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ul>'+
-      '<div class="tg">'+tags(p)+'</div>'+
-      '<p class="src">'+T('source')+' : '+esc(p.src[lang])+'</p></div>'+gal;
+    var D = (window.DETAILS||{})[id];
+    var imgs = []; if (p.img) imgs.push(p.img);
+    ((window.GALLERY||{})[id]||p.gallery||[]).forEach(function(g){ if (imgs.indexOf(g)<0) imgs.push(g); });
+    var alt = esc(p.alt?p.alt[lang]:p.title[lang]);
+    var left = imgs.length ? '<div class="dl-left'+(imgs.length===1?' one':'')+'">'+imgs.map(function(g,i){
+      return '<figure class="'+(LIGHTIMG.test(g)||/^(li-|fs-|smed-|abq-energie|tamis-plan|tamis-pieuvre|pao-.*plan|iso-|sndp-|steg-)/.test(g)?'lite':'')+'"><img src="'+g+'" alt="'+alt+'"'+(i?' loading="lazy"':'')+'></figure>';
+    }).join('')+'</div>' : '';
+    function list(a){ return '<ul>'+a.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ul>'; }
+    var txt;
+    function chips(arr,cls){ return '<div class="'+cls+'">'+arr.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'; }
+    if (D && D.tools) txt =
+      '<h4>'+T('d.prob')+'</h4><p>'+esc(D.prob[lang])+'</p>'+
+      '<h4>'+T('d.mt')+'</h4><p class="sub">'+T('d.meth')+'</p>'+chips(D.meth[lang],'badges')+
+      '<p class="sub">'+T('d.tools')+'</p>'+chips(D.tools[lang],'badges tool')+
+      '<h4>'+T('d.kw')+'</h4>'+chips(D.kw[lang],'tg kw')+
+      '<h4>'+T('d.res')+'</h4><div class="kpis">'+D.kpi[lang].map(function(k){return '<div class="kpi"><b>'+esc(k[0])+'</b><span>'+esc(k[1])+'</span></div>'}).join('')+'</div>'+
+      '<p class="note"><b>'+T('d.note')+' · </b>'+esc(D.note[lang])+'</p>'+
+      (D.link?'<a class="repo" href="'+D.link+'" target="_blank" rel="noopener">'+T('d.repo')+' ↗</a>':'');
+    else if (D) txt =
+      '<h4>'+T('d.prob')+'</h4><p>'+esc(D.prob[lang])+'</p>'+
+      '<h4>'+T('d.app')+'</h4>'+list(D.app[lang])+
+      '<h4>'+T('d.res')+'</h4>'+list(D.res[lang]);
+    else txt = list(p.more[lang]);
+    $('#dlg-body').innerHTML =
+      '<div class="dl c-'+p.cat+(imgs.length?'':' noimg')+'">'+left+
+      '<div class="dl-body"><div class="meta"><span class="cat">'+T('cat.'+p.cat)+'</span><span>'+esc(p.period)+'</span></div>'+
+      '<h3 id="dlg-title">'+esc(p.title[lang])+'</h3><p class="fig">'+esc(p.fig[lang])+'</p>'+txt+
+      (D&&D.tools?'':'<div class="tg">'+tags(p)+'</div>')+'</div></div>';
     var d = $('#dlg');
     if (d.showModal) d.showModal(); else d.setAttribute('open','');
     d.scrollTop = 0;
@@ -243,15 +263,8 @@
     if (e.target.id==='dlg'){ $('#dlg').close(); }
   });
 
-  /* compteur du premier chiffre + lueur qui suit la souris */
-  function countUp(){
-    var el = document.querySelector('[data-count]'); if (!el || reduced) return;
-    var end = +el.getAttribute('data-count'), t0 = null;
-    new IntersectionObserver(function(es, ob){ if (es[0].isIntersecting){ ob.disconnect(); requestAnimationFrame(function f(t){ if(!t0)t0=t; var k=Math.min((t-t0)/1200,1); el.textContent=Math.round(end*k); if(k<1) requestAnimationFrame(f); }); } }).observe(el);
-  }
-
   // Bouton CV : visible seulement si cv.pdf est présent dans le dépôt
   fetch('cv.pdf',{method:'HEAD'}).then(function(r){ if(r.ok) $('#cv-btn').hidden=false; }).catch(function(){});
 
-  renderStatic(); countUp(); requestAnimationFrame(tick);
+  renderStatic(); requestAnimationFrame(tick);
 })();
