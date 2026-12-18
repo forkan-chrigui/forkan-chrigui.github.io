@@ -11,7 +11,7 @@ window.UI = {
   fr: {
     "nav.timeline":"Parcours","nav.projects":"Projets","nav.stages":"Stages","nav.skills":"Compétences","nav.contact":"Contact",
     "hero.tag":"Bonjour ! Du modèle à l’atelier.","hero.title":"Voici","hero.open":"ENSIT · Tunis · Génie mécanique, 3GM Productique",
-    "hero.lead":"Je relie la <b>modélisation</b> et la <b>production</b> : optimisation (PLNE, CP), méthodes Lean et simulation 3D, <b>du calcul jusqu’à l’atelier</b>.",
+    "hero.lead":"Élève ingénieure en génie industriel : <b>Lean Management</b>, <b>planification et ordonnancement</b>, <b>optimisation des processus industriels</b> et <b>gestion de production</b>, <b>du calcul jusqu’à l’atelier</b>.","hero.avail":"À la recherche d’un PFE de 4 à 6 mois à partir de février 2027","contact.cv":"Télécharger le CV",
     "hero.cta1":"Voir les projets","hero.cv":"Voir le CV","hero.cta2":"Me contacter",
     "sec.interests":"Domaines d’intérêt","sec.good":"Ce que je fais de mieux",
     "sec.timeline":"Parcours","sec.timeline.sub":"De la première année d’ingénieur à aujourd’hui, à l’ENSIT.",
@@ -28,7 +28,7 @@ window.UI = {
   en: {
     "nav.timeline":"Journey","nav.projects":"Projects","nav.stages":"Internships","nav.skills":"Skills","nav.contact":"Contact",
     "hero.tag":"Hello! From model to shop floor.","hero.title":"Meet","hero.open":"ENSIT · Tunis · Mechanical engineering, 3GM Production",
-    "hero.lead":"I connect <b>modelling</b> and <b>production</b>: optimisation (MILP, CP), Lean methods and 3D simulation, <b>from calculation to the shop floor</b>.",
+    "hero.lead":"Industrial engineering student: <b>Lean Management</b>, <b>planning and scheduling</b>, <b>industrial process optimisation</b> and <b>production management</b>, <b>from calculation to the shop floor</b>.","hero.avail":"Looking for a 4 to 6-month final-year project (PFE) starting February 2027","contact.cv":"Download CV",
     "hero.cta1":"View projects","hero.cv":"View CV","hero.cta2":"Contact me",
     "sec.interests":"Areas of interest","sec.good":"What I do best",
     "sec.timeline":"Journey","sec.timeline.sub":"From the first engineering year to today, at ENSIT.",
@@ -46,8 +46,8 @@ window.UI = {
 
 // Phrases qui s’écrivent sous le nom
 window.TYPED = {
-  fr: ["Élève ingénieur en génie mécanique & productique","Optimisation et recherche opérationnelle","Lean manufacturing et qualité","Simulation et conception 3D"],
-  en: ["Mechanical & production engineering student","Optimisation and operations research","Lean manufacturing and quality","Simulation and 3D design"]
+  fr: ["Élève ingénieure en génie industriel","Lean Management et gestion de production","Planification et ordonnancement","Optimisation des processus industriels"],
+  en: ["Industrial engineering student","Lean Management and production management","Planning and scheduling","Industrial process optimisation"]
 };
 
 window.INTERESTS = {
@@ -57,14 +57,14 @@ window.INTERESTS = {
 
 window.STRENGTHS = {
   fr: [
-    ["Modéliser et optimiser","PLNE, programmation par contraintes et Python : 15 solutions de Pareto en quelques secondes (≈ 5 s ; test borné à 90 s)."],
-    ["Améliorer un flux de production","SMED, VSM et simulation : changement de série ramené de 45 à 30 minutes."],
+    ["Modéliser et optimiser","PLNE, programmation par contraintes et Python : 15 solutions de Pareto en quelques secondes."],
+    ["Améliorer un flux de production","SMED, VSM et simulation : changement de série ramené de 45 à 30 minutes (cas d’étude)."],
     ["Dimensionner une installation","Skid de pompage chez SNDP AGIL : pompe, moteur de 18,5 kW, instrumentation et sécurité."],
     ["Concevoir et simuler en 3D","CATIA V5, Abaqus et RoboDK, du plan au modèle validé."]
   ],
   en: [
     ["Model and optimise","MILP, constraint programming and Python: 15 Pareto solutions in a few seconds."],
-    ["Improve a production flow","SMED, VSM and simulation: changeover cut from 45 to 30 minutes."],
+    ["Improve a production flow","SMED, VSM and simulation: changeover cut from 45 to 30 minutes (case study)."],
     ["Size an installation","Pumping skid at SNDP AGIL: pump, 18.5 kW motor, instrumentation and safety."],
     ["Design and simulate in 3D","CATIA V5, Abaqus and RoboDK, from drawing to validated model."]
   ]
@@ -122,7 +122,7 @@ window.SKILLS = {
 // cat : opt | prod | sim | ent | stage
 window.PROJECTS = [
 {
-  id:"logistique-inverse", cat:"opt", img:"chart-pareto.png", period:"2026–2027",
+  id:"logistique-inverse", cat:"opt", img:"chart-pareto.png", period:"09–10/2026",
   alt:{fr:"Front de Pareto de 15 solutions : tonnage valorisé en fonction du coût annuel",en:"Pareto front of 15 solutions: recovered tonnage versus annual cost"},
   title:{fr:"Logistique inverse : front de Pareto",en:"Reverse logistics: Pareto front"},
   tags:["PLNE","Python","PuLP","HiGHS"],
@@ -181,14 +181,14 @@ window.PROJECTS = [
   alt:{fr:"Diagramme en cascade du changement de série de 45 à 30 minutes",en:"Waterfall chart of the changeover from 45 to 30 minutes"},
   title:{fr:"SMED : changement de série de 45 à 30 min",en:"SMED: changeover from 45 to 30 min"},
   tags:["SMED","VSM","Yamazumi","SimPy"],
-  fig:{fr:"−33 % de temps de changement",en:"−33 % changeover time"},
+  fig:{fr:"Cas d’étude · −33 % de temps de changement",en:"Case study · −33 % changeover time"},
   sum:{fr:"Cas d’étude du goulet CNC : changement de série de 45 à 30 minutes avec la méthode SMED, capacité confirmée par simulation SimPy (sans mesure en atelier).",en:"Case study of the CNC bottleneck: changeover from 45 to 30 minutes with SMED, capacity confirmed by SimPy simulation (no workshop measurement)."},
-  more:{fr:["Cas d’étude : durées de référence du cas d’étude (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.",
+  more:{fr:["Cas d’étude : durées de référence (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.",
     "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.",
     "Trois gains : outils préparés avant l’arrêt (−6 min), programme prêt avant l’arrêt (−3 min), réglage hors machine (−6 min).",
     "Le changement passe de 45 à 30 minutes ; la capacité de 353 à 383 pièces par jour (+8,5 %) avec 2 changements par jour.",
     "Simulation SimPy sur 200 jours : 352,8 → 382,7 pièces par jour ; gain de 30,0 pièces, positif chaque jour."],
-    en:["Case study: reference durations of the case study (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.",
+    en:["Case study: reference durations (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.",
     "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.",
     "Three gains: tools prepared before stopping (−6 min), program ready before stopping (−3 min), off-machine setting (−6 min).",
     "Changeover drops from 45 to 30 minutes; capacity from 353 to 383 parts a day (+8.5 %) with 2 changeovers a day.",
@@ -196,7 +196,7 @@ window.PROJECTS = [
   src:{fr:"Fiche de synthèse SMED.",en:"SMED summary sheet."}
 },
 {
-  id:"iso", cat:"prod", img:"iso-carto.png", period:"2023–2024",
+  id:"iso", cat:"prod", img:"iso-carto.png", period:"09–12/2024",
   alt:{fr:"Cartographie des processus d’une entreprise fictive de jus de fraise",en:"Process map of a fictional strawberry-juice company"},
   title:{fr:"ISO 9001 : projet de fin d’année",en:"ISO 9001: end-of-year project"},
   tags:["ISO 9001","Processus","KPI","PDCA"],
@@ -472,8 +472,8 @@ window.DETAILS = {
 "smed": {
   prob:{fr:"Le changement de série du goulet CNC d’un atelier d’usinage dure 45 minutes et limite la production de toute la ligne : comment le réduire sans investissement lourd, et quel gain de capacité en attendre ?",
         en:"The changeover on the CNC bottleneck of a machining shop takes 45 minutes and limits the whole line: how can it be cut without heavy investment, and what capacity gain can be expected?"},
-  app:{fr:["Cas d’étude : durées de référence du cas d’étude (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.", "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.", "Trois actions peu coûteuses : outils préparés sur chariot avant l’arrêt (−6 min), programme et documents prêts avant l’arrêt (−3 min), préréglage des outils hors machine (−6 min) ; 5S, ECRS, fiche standard et check-list.", "Calcul de capacité (T − n × C) / tc, puis simulation SimPy sans hasard et sur 200 journées avec variabilité."],
-       en:["Case study: reference durations of the case study (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.", "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.", "Three low-cost actions: tools prepared on a trolley before stopping (−6 min), program and documents ready before stopping (−3 min), tool presetting off the machine (−6 min); 5S, ECRS, standard sheet and checklist.", "Capacity calculation (T − n × C) / tc, then SimPy simulation without randomness and over 200 days with variability."]},
+  app:{fr:["Cas d’étude : durées de référence (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.", "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.", "Trois actions peu coûteuses : outils préparés sur chariot avant l’arrêt (−6 min), programme et documents prêts avant l’arrêt (−3 min), préréglage des outils hors machine (−6 min) ; 5S, ECRS, fiche standard et check-list.", "Calcul de capacité (T − n × C) / tc, puis simulation SimPy sans hasard et sur 200 journées avec variabilité."],
+       en:["Case study: reference durations (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.", "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.", "Three low-cost actions: tools prepared on a trolley before stopping (−6 min), program and documents ready before stopping (−3 min), tool presetting off the machine (−6 min); 5S, ECRS, standard sheet and checklist.", "Capacity calculation (T − n × C) / tc, then SimPy simulation without randomness and over 200 days with variability."]},
   res:{fr:["Changement : 45 → 30 min (−33 %). Capacité : 353 → 383 pièces par jour (+8,5 %) avec 2 changements par jour.", "Plus on change de série, plus le gain grandit : +3,8 % avec 1 changement par jour, +22,8 % avec 4.", "SimPy sur 200 jours : 352,8 → 382,7 pièces par jour, gain de 30,0 pièces positif chaque jour.", "Limites : détail des tâches, temps disponible (443 min) et temps de cycle sont des valeurs d’illustration ; gain à confirmer par un chronométrage en atelier."],
        en:["Changeover: 45 → 30 min (−33 %). Capacity: 353 → 383 parts a day (+8.5 %) with 2 changeovers a day.", "The more often the line changes over, the bigger the gain: +3.8 % with 1 changeover a day, +22.8 % with 4.", "SimPy over 200 days: 352.8 → 382.7 parts a day, gain of 30.0 parts, positive every day.", "Limits: task detail, available time (443 min) and cycle time are illustrative values; gain to be confirmed by timing in a real workshop."]},
   prob:{fr:"Sur une machine CNC qui est le goulet d’étranglement d’un atelier d’usinage, chaque changement de série immobilise la machine 45 minutes et limite toute la ligne. Objectif : réduire ce temps d’arrêt sans investissement lourd et chiffrer le gain de capacité.",
@@ -484,10 +484,10 @@ window.DETAILS = {
        en:["Python", "SimPy"]},
   kw:{fr:["Lean Manufacturing", "Amélioration continue", "Réduction des temps d’arrêt", "Analyse des processus", "Gestion des goulets d’étranglement", "Simulation"],
        en:["Lean Manufacturing", "Continuous improvement", "Downtime reduction", "Process analysis", "Bottleneck management", "Simulation"]},
-  kpi:{fr:[["45 → 30 min", "Temps de changement de série"], ["−33 %", "Temps d’arrêt machine"], ["353 → 383", "Pièces par jour"], ["+8,5 %", "Capacité de production"], ["200 jours", "Simulés avec SimPy"]],
-       en:[["45 → 30 min", "Changeover time"], ["−33 %", "Machine downtime"], ["353 → 383", "Parts per day"], ["+8.5 %", "Production capacity"], ["200 days", "Simulated with SimPy"]]},
-  note:{fr:"Cas d’étude : durées de référence du cas d’étude. Résultats issus d’une analyse et d’une simulation, pas d’une intervention réelle en atelier.",
-       en:"Case study: reference durations of the case study. Results come from analysis and simulation, not from a real workshop intervention."}
+  kpi:{fr:[["45 → 30 min", "Temps de changement de série"], ["−33 %", "Temps d’arrêt machine (cas d’étude)"], ["353 → 383", "Pièces par jour"], ["+8,5 %", "Capacité de production"], ["200 jours", "Simulés avec SimPy"]],
+       en:[["45 → 30 min", "Changeover time"], ["−33 %", "Machine downtime (case study)"], ["353 → 383", "Parts per day"], ["+8.5 %", "Production capacity"], ["200 days", "Simulated with SimPy"]]},
+  note:{fr:"Cas d’étude : durées de référence. Résultats issus d’une analyse et d’une simulation, pas d’une intervention réelle en atelier.",
+       en:"Case study: reference durations. Results come from analysis and simulation, not from a real workshop intervention."}
 },
 "iso": {
   prob:{fr:"Comment comprendre la norme ISO 9001 puis la mettre en place dans une entreprise de production de jus de fraise (entreprise fictive) ?",

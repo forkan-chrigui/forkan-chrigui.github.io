@@ -298,7 +298,7 @@
   });
 
   // Bouton CV : visible seulement si cv.pdf est présent dans le dépôt
-  fetch('cv.pdf',{method:'HEAD'}).then(function(r){ if(r.ok) $('#cv-btn').hidden=false; }).catch(function(){});
+  fetch('cv.pdf',{method:'HEAD'}).then(function(r){ if(r.ok){ $('#cv-btn').hidden=false; $('#cv-dl').hidden=false; } }).catch(function(){});
 
   renderStatic(); requestAnimationFrame(tick);
 })();
