@@ -222,36 +222,70 @@
   window.addEventListener('load', function(){ scrollers.forEach(function(s){ s.measure(); }); });
 
   /* ---------- fiche détail ---------- */
+  var gal = null;
+  function initGallery(root){
+    var track = root.querySelector('.gal-track'); if (!track) { gal = null; return; }
+    var slides = track.children, n = slides.length, cur = 0;
+    var cnt = root.querySelector('.gal-count'), dots = root.querySelectorAll('.gal-dot');
+    function go(i){
+      cur = (i + n) % n;
+      track.style.transform = 'translateX(' + (-100 * cur) + '%)';
+      for (var k = 0; k < n; k++) slides[k].setAttribute('aria-hidden', k === cur ? 'false' : 'true');
+      if (cnt) cnt.textContent = (cur + 1) + ' ' + T('d.of') + ' ' + n;
+      for (var j = 0; j < dots.length; j++) dots[j].classList.toggle('on', j === cur);
+    }
+    var pv = root.querySelector('.gal-prev'), nx = root.querySelector('.gal-next');
+    if (pv) pv.addEventListener('click', function(){ go(cur - 1); });
+    if (nx) nx.addEventListener('click', function(){ go(cur + 1); });
+    for (var j = 0; j < dots.length; j++) (function(j){ dots[j].addEventListener('click', function(){ go(j); }); })(j);
+    var x0 = null, stage = root.querySelector('.gal-stage');
+    stage.addEventListener('touchstart', function(ev){ x0 = ev.touches[0].clientX; }, {passive:true});
+    stage.addEventListener('touchend', function(ev){
+      if (x0 === null) return; var dx = ev.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40 && n > 1) go(cur + (dx < 0 ? 1 : -1));
+    }, {passive:true});
+    go(0);
+    gal = n > 1 ? { prev:function(){ go(cur - 1); }, next:function(){ go(cur + 1); } } : null;
+  }
+  document.addEventListener('keydown', function(ev){
+    var d = $('#dlg'); if (!gal || !d || !d.open) return;
+    if (ev.key === 'ArrowLeft') { ev.preventDefault(); gal.prev(); }
+    else if (ev.key === 'ArrowRight') { ev.preventDefault(); gal.next(); }
+  });
   function openProject(id){
     var p = PROJECTS.filter(function(x){return x.id===id})[0]; if(!p) return;
     var D = (window.DETAILS||{})[id];
     var imgs = []; if (p.img) imgs.push(p.img);
     ((window.GALLERY||{})[id]||p.gallery||[]).forEach(function(g){ if (imgs.indexOf(g)<0) imgs.push(g); });
-    var alt = esc(p.alt?p.alt[lang]:p.title[lang]);
-    var left = imgs.length ? '<div class="dl-left'+(imgs.length===1?' one':'')+'">'+imgs.map(function(g,i){
-      return '<figure class="'+(LIGHTIMG.test(g)||/^(li-|fs-|smed-|abq-energie|tamis-plan|tamis-pieuvre|pao-.*plan|iso-|sndp-|steg-)/.test(g)?'lite':'')+'"><img src="'+g+'" alt="'+alt+'"'+(i?' loading="lazy"':'')+'></figure>';
-    }).join('')+'</div>' : '';
+    var alt = esc(p.alt?p.alt[lang]:p.title[lang]), ttl = esc(p.title[lang]);
+    var LITE = /^(li-|fs-|smed-|abq-energie|tamis-plan|tamis-pieuvre|pao-.*plan|iso-|sndp-|steg-)/;
+    var many = imgs.length > 1;
+    var left = imgs.length ? '<div class="dl-left"><div class="gal'+(many?'':' one')+'">'+
+      '<div class="gal-stage" aria-roledescription="carousel" aria-label="'+ttl+'"><div class="gal-track">'+imgs.map(function(g,i){
+        return '<figure class="slide'+(LIGHTIMG.test(g)||LITE.test(g)?' lite':'')+'"><img src="'+g+'" alt="'+(i?ttl+' ('+(i+1)+'/'+imgs.length+')':alt)+'" draggable="false"></figure>';
+      }).join('')+'</div>'+
+      (many?'<button type="button" class="gal-btn gal-prev" aria-label="'+T('d.prevI')+'">‹</button><button type="button" class="gal-btn gal-next" aria-label="'+T('d.nextI')+'">›</button><span class="gal-count" aria-live="polite"></span>':'')+
+      '</div>'+
+      (many?'<div class="gal-dots">'+imgs.map(function(g,i){return '<button type="button" class="gal-dot" aria-label="'+(i+1)+' / '+imgs.length+'"></button>'}).join('')+'</div>':'')+
+      '</div></div>' : '';
     function list(a){ return '<ul>'+a.map(function(l){return '<li>'+esc(l)+'</li>'}).join('')+'</ul>'; }
-    var txt;
     function chips(arr,cls){ return '<div class="'+cls+'">'+arr.map(function(t){return '<span>'+esc(t)+'</span>'}).join('')+'</div>'; }
-    if (D && D.tools) txt =
+    var txt;
+    if (D && D.meth) txt =
       '<h4>'+T('d.prob')+'</h4><p>'+esc(D.prob[lang])+'</p>'+
       '<h4>'+T('d.mt')+'</h4><p class="sub">'+T('d.meth')+'</p>'+chips(D.meth[lang],'badges')+
-      '<p class="sub">'+T('d.tools')+'</p>'+chips(D.tools[lang],'badges tool')+
+      (D.tools[lang].length?'<p class="sub">'+T('d.tools')+'</p>'+chips(D.tools[lang],'badges tool'):'')+
       '<h4>'+T('d.kw')+'</h4>'+chips(D.kw[lang],'tg kw')+
       '<h4>'+T('d.res')+'</h4><div class="kpis">'+D.kpi[lang].map(function(k){return '<div class="kpi"><b>'+esc(k[0])+'</b><span>'+esc(k[1])+'</span></div>'}).join('')+'</div>'+
       '<p class="note"><b>'+T('d.note')+' · </b>'+esc(D.note[lang])+'</p>'+
+      '<details class="more-d"><summary>'+T('d.more')+'</summary><h5>'+T('d.app')+'</h5>'+list(D.app[lang])+'<h5>'+T('d.res')+'</h5>'+list(D.res[lang])+'</details>'+
       (D.link?'<a class="repo" href="'+D.link+'" target="_blank" rel="noopener">'+T('d.repo')+' ↗</a>':'');
-    else if (D) txt =
-      '<h4>'+T('d.prob')+'</h4><p>'+esc(D.prob[lang])+'</p>'+
-      '<h4>'+T('d.app')+'</h4>'+list(D.app[lang])+
-      '<h4>'+T('d.res')+'</h4>'+list(D.res[lang]);
-    else txt = list(p.more[lang]);
+    else txt = list(p.more[lang])+'<div class="tg">'+tags(p)+'</div>';
     $('#dlg-body').innerHTML =
       '<div class="dl c-'+p.cat+(imgs.length?'':' noimg')+'">'+left+
       '<div class="dl-body"><div class="meta"><span class="cat">'+T('cat.'+p.cat)+'</span><span>'+esc(p.period)+'</span></div>'+
-      '<h3 id="dlg-title">'+esc(p.title[lang])+'</h3><p class="fig">'+esc(p.fig[lang])+'</p>'+txt+
-      (D&&D.tools?'':'<div class="tg">'+tags(p)+'</div>')+'</div></div>';
+      '<h3 id="dlg-title">'+ttl+'</h3><p class="fig">'+esc(p.fig[lang])+'</p>'+txt+'</div></div>';
+    initGallery($('#dlg-body'));
     var d = $('#dlg');
     if (d.showModal) d.showModal(); else d.setAttribute('open','');
     d.scrollTop = 0;

@@ -183,11 +183,28 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
 .dl{display:grid;grid-template-columns:1.1fr .9fr;align-items:start;--deep:var(--blue)}
 .dl.noimg{grid-template-columns:1fr}
 .dl.c-prod{--deep:var(--mint)}.dl.c-sim{--deep:var(--lav)}.dl.c-ent{--deep:var(--peach)}.dl.c-stage{--deep:var(--rose)}
-.dl-left{display:grid;gap:10px;padding:14px;background:#060A14;border-right:1px solid var(--line);align-content:start;min-height:100%}
-.dl-left figure{background:#070C18;border:1px solid var(--line);overflow:hidden;display:flex;align-items:center;justify-content:center}
-.dl-left figure.lite{background:#EEF2F9}
-.dl-left img{width:100%;height:auto;max-height:430px;object-fit:contain;display:block}
-.dl-left.one img{max-height:70vh}
+.dl-left{padding:16px;background:#060A14;border-right:1px solid var(--line);align-self:stretch}
+.gal{display:grid;gap:12px;position:sticky;top:16px}
+.gal-stage{position:relative;height:min(62vh,540px);overflow:hidden;border:1px solid var(--line);background:#070C18;touch-action:pan-y}
+.gal-track{display:flex;height:100%;transition:transform .5s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.gal .slide{flex:0 0 100%;height:100%;margin:0;display:flex;align-items:center;justify-content:center;background:#070C18;padding:10px}
+.gal .slide.lite{background:#EEF2F9}
+.gal .slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;user-select:none}
+.gal-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border:1px solid var(--line);background:rgba(7,12,24,.82);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 3px;transition:background .2s,border-color .2s}
+.gal-btn:hover,.gal-btn:focus-visible{background:var(--blue-d);border-color:var(--deep);outline:0}
+.gal-prev{left:10px}.gal-next{right:10px}
+.gal-count{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-family:var(--m);font-size:12px;color:#fff;background:rgba(7,12,24,.82);border:1px solid var(--line);padding:3px 10px}
+.gal-dots{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.gal-dot{width:9px;height:9px;border-radius:50%;border:1px solid var(--deep);background:transparent;padding:0;cursor:pointer;transition:background .25s,transform .25s}
+.gal-dot.on{background:var(--deep);transform:scale(1.25)}
+.dl-body .more-d{margin-top:16px;border:1px solid var(--line);padding:0 14px;background:#0B1120}
+.dl-body .more-d summary{cursor:pointer;padding:12px 0;font-family:var(--m);font-size:12.5px;letter-spacing:.08em;color:var(--deep);list-style:none}
+.dl-body .more-d summary::-webkit-details-marker{display:none}
+.dl-body .more-d summary::before{content:"+ ";}
+.dl-body .more-d[open] summary::before{content:"− ";}
+.dl-body .more-d h5{margin:12px 0 6px;font-size:12px;font-family:var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.dl-body .more-d ul{margin-bottom:14px}
+@media (prefers-reduced-motion:reduce){.gal-track{transition:none}}
 .dl-body{padding:30px 34px 36px}
 .dl-body .meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--m);font-size:12px;color:var(--deep);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;padding-right:44px}
 .dl-body .meta span:last-child{color:var(--ink2);text-transform:none;letter-spacing:0}
@@ -222,7 +239,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.7,.2,1)}
   .btn{padding:14px 18px}
   .duo{grid-template-columns:1fr;margin-top:56px}  section{padding:44px 16px}
   .stages{grid-template-columns:1fr}.stg{grid-template-columns:1fr}.stg .thumb{min-height:200px}
-  .dl{grid-template-columns:1fr}.dl-left{border-right:0;border-bottom:1px solid var(--line)}.dl-body{position:static;padding:22px}.dl-left img{max-height:300px}.dl-body .kpis{grid-template-columns:1fr}
+  .dl{grid-template-columns:1fr}.gal{position:static}.dl-left{position:static;border-right:0;border-bottom:1px solid var(--line);padding:12px}.gal-stage{height:min(52vh,340px)}.dl-body{position:static;padding:22px}.dl-body .kpis{grid-template-columns:1fr}
   .arrow{width:50px;height:50px}
   .rowwrap{margin:0 -16px!important}
   .rowwrap::before,.rowwrap::after{width:14px}

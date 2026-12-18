@@ -22,7 +22,7 @@ window.UI = {
     "cert.1":"formation en ligne, SAP Learning","cert.2":"formation en ligne, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
     "sec.contact":"Contact","sec.contact.sub":"Un stage, un PFE ou une question sur un projet ? Écrivez-moi : je réponds volontiers.",
     "foot":"Portfolio d’ingénieur, ENSIT","foot.top":"Haut de page ↑",
-    "d.prob":"Problématique","d.app":"Approche","d.mt":"Outils et méthodes","d.meth":"Méthodes","d.tools":"Outils","d.kw":"Mots-clés","d.note":"Cadre du projet","d.repo":"Voir le code sur GitHub","d.res":"Résultats","detail":"Voir le détail","source":"Source","prev":"Précédent","next":"Suivant",
+    "d.more":"Détail de l’approche et des résultats","d.of":"sur","d.prevI":"Image précédente","d.nextI":"Image suivante","d.prob":"Problématique","d.app":"Approche","d.mt":"Outils et méthodes","d.meth":"Méthodes","d.tools":"Outils","d.kw":"Mots-clés","d.note":"Cadre du projet","d.repo":"Voir le code sur GitHub","d.res":"Résultats","detail":"Voir le détail","source":"Source","prev":"Précédent","next":"Suivant",
     "cat.opt":"Optimisation","cat.prod":"Production et qualité","cat.sim":"Simulation et CAO","cat.ent":"Entrepreneuriat","cat.stage":"Stage"
   },
   en: {
@@ -39,7 +39,7 @@ window.UI = {
     "cert.1":"online course, SAP Learning","cert.2":"online course, Alison, score 96 %","cert.3":"certification, The Knights of Safety Academy",
     "sec.contact":"Contact","sec.contact.sub":"An internship, a final-year project or a question about a project? Write to me, I’m happy to answer.",
     "foot":"Engineer’s portfolio, ENSIT","foot.top":"Back to top ↑",
-    "d.prob":"Problem","d.app":"Approach","d.mt":"Tools and methods","d.meth":"Methods","d.tools":"Tools","d.kw":"Keywords","d.note":"Project scope","d.repo":"View code on GitHub","d.res":"Results","detail":"See details","source":"Source","prev":"Previous","next":"Next",
+    "d.more":"Approach and results in detail","d.of":"of","d.prevI":"Previous image","d.nextI":"Next image","d.prob":"Problem","d.app":"Approach","d.mt":"Tools and methods","d.meth":"Methods","d.tools":"Tools","d.kw":"Keywords","d.note":"Project scope","d.repo":"View code on GitHub","d.res":"Results","detail":"See details","source":"Source","prev":"Previous","next":"Next",
     "cat.opt":"Optimisation","cat.prod":"Production and quality","cat.sim":"Simulation and CAD","cat.ent":"Entrepreneurship","cat.stage":"Internship"
   }
 };
@@ -183,12 +183,12 @@ window.PROJECTS = [
   tags:["SMED","VSM","Yamazumi","SimPy"],
   fig:{fr:"−33 % de temps de changement",en:"−33 % changeover time"},
   sum:{fr:"Cas d’étude du goulet CNC : changement de série de 45 à 30 minutes avec la méthode SMED, capacité confirmée par simulation SimPy (sans mesure en atelier).",en:"Case study of the CNC bottleneck: changeover from 45 to 30 minutes with SMED, capacity confirmed by SimPy simulation (no workshop measurement)."},
-  more:{fr:["Cas d’étude : durées de référence fournies par l’enseignant (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.",
+  more:{fr:["Cas d’étude : durées de référence du cas d’étude (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.",
     "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.",
     "Trois gains : outils préparés avant l’arrêt (−6 min), programme prêt avant l’arrêt (−3 min), réglage hors machine (−6 min).",
     "Le changement passe de 45 à 30 minutes ; la capacité de 353 à 383 pièces par jour (+8,5 %) avec 2 changements par jour.",
     "Simulation SimPy sur 200 jours : 352,8 → 382,7 pièces par jour ; gain de 30,0 pièces, positif chaque jour."],
-    en:["Case study: reference durations supplied by the teacher (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.",
+    en:["Case study: reference durations of the case study (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.",
     "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.",
     "Three gains: tools prepared before stopping (−6 min), program ready before stopping (−3 min), off-machine setting (−6 min).",
     "Changeover drops from 45 to 30 minutes; capacity from 353 to 383 parts a day (+8.5 %) with 2 changeovers a day.",
@@ -203,12 +203,12 @@ window.PROJECTS = [
   fig:{fr:"3 indicateurs · procédure en 9 étapes",en:"3 KPIs · 9-step procedure"},
   sum:{fr:"Comprendre la norme ISO 9001 puis l’appliquer à une entreprise fictive de production de jus de fraise.",en:"Understand ISO 9001, then apply it to a fictional strawberry-juice company."},
   more:{fr:[
-    "Projet de fin d’année en binôme (Soudana Nour Elhouda), encadré par le Dr Moez Bellamine.",
+    
     "Cartographie des processus (management, réalisation, support) et processus de production en 5 activités avec acteurs, ressources et 3 indicateurs : non-conformité du jus, efficacité des machines d’extraction, non-conformité des emballages.",
     "Procédure de préparation des fraises (PRC.PRE.01), logigramme et fiches d’enregistrement.",
     "Procédure de mise en place de la norme (PRC.ELA.01) en 9 étapes, de l’engagement de la direction à l’audit de certification."],
     en:[
-    "End-of-year project in a pair (Soudana Nour Elhouda), supervised by Dr Moez Bellamine.",
+    
     "Process map (management, realisation, support) and a production process in 5 activities with actors, resources and 3 KPIs: juice non-conformity rate, extraction machine efficiency, packaging non-conformity rate.",
     "Strawberry preparation procedure (PRC.PRE.01), flowchart and record forms.",
     "Standard implementation procedure (PRC.ELA.01) in 9 steps, from management commitment to the certification audit."]},
@@ -225,12 +225,12 @@ window.PROJECTS = [
     "Empilements alternés et symétriques comparés : la flexion est sensible à la position des couches.",
     "L’énergie de déformation maximale passe de 87,3 % à 70,1 % de celle de l’acier pur quand on passe de 2 à 12 couches.",
     "Modèle validé : maillage de 1 mm retenu (variation < 1 % avec 0,75 mm), module apparent de 139,0 à 139,4 GPa pour 139,5 GPa en théorie.",
-    "PFA 2 en binôme (Mariem Jlili), encadré par le Pr Najjar Walid."],
+    ],
     en:[
     "Alternating and symmetric stackings compared: bending is sensitive to layer position.",
     "Maximum strain energy falls from 87.3 % to 70.1 % of pure steel when going from 2 to 12 layers.",
     "Model validated: 1 mm mesh kept (< 1 % change with 0.75 mm), apparent modulus of 139.0 to 139.4 GPa against 139.5 GPa in theory.",
-    "Second-year project in a pair (Mariem Jlili), supervised by Pr Najjar Walid."]},
+    ]},
   src:{fr:"Rapport PFA 2.",en:"Second-year project report (PFA 2)."}
 },
 {
@@ -250,7 +250,7 @@ window.PROJECTS = [
     "MoveJ (joint) and MoveL (linear) trajectory over 9 targets: approach, pick, place and return.",
     "SPEL+ program for the RC180 controller, generated from RoboDK (Python).",
     "The simulation validates the motion sequence; the report gives no figure for the gap with the real cell."]},
-  src:{fr:"TP de robotique, 2GM-A, Pr Moez Bellamine, 2025-2026.",en:"Robotics lab, 2GM-A, Pr Moez Bellamine, 2025-2026."}
+  src:{fr:"TP de robotique, 2GM-A, 2025-2026.",en:"Robotics lab, 2GM-A, 2025-2026."}
 },
 {
   id:"cnc", cat:"sim", img:null, period:"2024–2025",
@@ -314,12 +314,12 @@ window.PROJECTS = [
     "Analyse fonctionnelle : FS1 tamiser le sable brut (50 %), FS2 déchets dans des seaux (30 %), FS3 régler et contrôler (10 %), FS4 se stabiliser (10 %).",
     "Maille interchangeable de 2 ou 5 mm, pente de 5 à 10°.",
     "AMDEC de cinq composants, carter et arrêt d’urgence.",
-    "Projet en binôme (Mariem Jlili), 2GM."],
+    ],
     en:[
     "Functional analysis: FS1 sieve raw sand (50 %), FS2 waste into buckets (30 %), FS3 adjust and control (10 %), FS4 stay stable (10 %).",
     "Interchangeable 2 or 5 mm mesh, 5 to 10° slope.",
     "FMEA of five components, guard and emergency stop.",
-    "Pair project (Mariem Jlili), 2nd year."]},
+    ]},
   src:{fr:"Rapport de projet d’ingénierie des systèmes, 2024-2025.",en:"Systems engineering project report, 2024-2025."}
 },
 {
@@ -330,21 +330,21 @@ window.PROJECTS = [
   fig:{fr:"Seuil de rentabilité : 7 sites par an",en:"Break-even: 7 sites a year"},
   sum:{fr:"Pièges flottants à déchets fabriqués en Tunisie pour oueds, canaux et ports : étude de marché, financière et juridique.",en:"Floating waste traps made in Tunisia for wadis, canals and ports: market, financial and legal study."},
   more:{fr:[
-    "Projet d’entrepreneuriat du cours Création d’Entreprise (ENSIT, 3GM Productique), en équipe de trois : Forkan Chrigui, Farah Hammami, Fatma Trabelsi. Mon rôle : technique et production (conception des filets et barrages, fabrication, installation, SAV, contrôle qualité).",
+    "Projet d’entrepreneuriat du cours Création d’Entreprise (ENSIT, 3GM Productique). Mon rôle : technique et production (conception des filets et barrages, fabrication, installation, SAV, contrôle qualité).",
     "Offre tout-en-un : capter, retirer puis valoriser les déchets flottants avant la mer, avec fabrication locale, installation et entretien. Prix de travail : environ 14 000 TND par site la première année (8 000 d’installation et 6 000 d’entretien).",
     "Marché : ports en priorité, puis municipalités, zones industrielles (site pilote) et hôtels (prescripteurs). Hypothèse de 60 prospects qualifiés et de 6 à 15 sites équipés en 12 mois, 10 au scénario central.",
     "Finance : lancement de 24 500 TND (12 000 d’apport des associés, 12 500 de prêt à environ 409 TND par mois). Marge de 6 200 TND par site (44 %) pour 39 600 TND de charges fixes par an, donc seuil à 6,4 soit 7 sites ; résultat de +22 400 TND à 10 sites.",
     "Trésorerie : besoin en fonds de roulement d’environ 19 500 TND (37 000 sans acompte), couvert par un acompte de 40 %, un pilote payé à 30 jours et une ligne de 15 000 TND.",
-    "Juridique : SARL à trois associés ; autorisations d’exploitation à confirmer ; label Startup Act possible mais non acquis, aucune aide n’est comptée dans le financement.",
-    "Prix, taux de conversion et chiffre d’affaires sont des hypothèses de l’équipe, à valider par entretiens, devis et pilote."],
+    "Juridique : SARL ; autorisations d’exploitation à confirmer ; label Startup Act possible mais non acquis, aucune aide n’est comptée dans le financement.",
+    "Prix, taux de conversion et chiffre d’affaires sont des hypothèses de travail, à valider par entretiens, devis et pilote."],
     en:[
-    "Entrepreneurship project for the Business Creation course (ENSIT, 3GM Production), in a team of three: Forkan Chrigui, Farah Hammami, Fatma Trabelsi. My role: technical and production (design of nets and booms, manufacturing, installation, after-sales, quality control).",
+    "Entrepreneurship project for the Business Creation course (ENSIT, 3GM Production). My role: technical and production (design of nets and booms, manufacturing, installation, after-sales, quality control).",
     "All-in-one offer: capture, remove, then recover floating waste before it reaches the sea, with local manufacturing, installation and maintenance. Working price: about 14,000 TND per site in year one (8,000 installation and 6,000 maintenance).",
     "Market: ports first, then municipalities, industrial zones (pilot site) and hotels (prescribers). Assumption of 60 qualified prospects and 6 to 15 sites equipped in 12 months, 10 in the central scenario.",
     "Finance: 24,500 TND launch budget (12,000 partner contribution, 12,500 loan at about 409 TND a month). Margin of 6,200 TND per site (44 %) against 39,600 TND of fixed costs a year, so break-even at 6.4, i.e. 7 sites; result of +22,400 TND at 10 sites.",
     "Cash: working-capital need of about 19,500 TND (37,000 without a deposit), covered by a 40 % deposit, a pilot paid at 30 days and a 15,000 TND credit line.",
-    "Legal: limited liability company (SARL) with three partners; operating permits to be confirmed; Startup Act label possible but not guaranteed, no subsidy is counted in the financing.",
-    "Prices, conversion rate and revenue are team assumptions, to be validated through interviews, quotes and a pilot."]},
+    "Legal: limited liability company (SARL); operating permits to be confirmed; Startup Act label possible but not guaranteed, no subsidy is counted in the financing.",
+    "Prices, conversion rate and revenue are working assumptions, to be validated through interviews, quotes and a pilot."]},
   src:{fr:"Présentation AquaCatch, ENSIT, Création d’Entreprise, 2026/2027. Graphique recalculé à partir des chiffres de la présentation.",en:"AquaCatch presentation, ENSIT, Business Creation, 2026/2027. Chart recomputed from the presentation figures."}
 },
 {
@@ -360,14 +360,14 @@ window.PROJECTS = [
     "Points à clarifier avec la SNDP : refoulement de 7 bar non atteint avec 65 m, marge de NPSH de 0,2 m sur la courbe de la consultation.",
     "Réseau supposé de 13 à 24 m pour 65 m fournis : la vanne de régulation devrait absorber 40 à 52 m. Aux lois de similitude, à 80 % de vitesse le débit tombe à 80 %, la hauteur à 64 % et la puissance à 51 %.",
     "Équipements, instrumentation, sécurité (arrêt d’urgence ≤ 0,5 s, soupape sous 16 barg), accouplement présélectionné à 91 N·m et programme d’essais.",
-    "Étude préliminaire : calculs analytiques, longueurs supposées, relevé du site à faire. Encadrant : M. Aymen Gdouda."],
+    "Étude préliminaire : calculs analytiques, longueurs supposées, relevé du site à faire."],
     en:[
     "APTE functional analysis: 3 service functions, 7 requirements, functional specification.",
     "Check of the design basis: Δp = 5.36 bar, hydraulic power 7.44 kW, shaft power 10.9 kW (13.2 kW in the tender), torque 36 N·m; 18.5 kW motor, about 40 % margin.",
     "Points to clarify with SNDP: 7 bar discharge not reached with 65 m, NPSH margin of only 0.2 m on the tender curve.",
     "Assumed network of 13 to 24 m for 65 m delivered: the control valve would absorb 40 to 52 m. By similarity laws, at 80 % speed flow falls to 80 %, head to 64 % and power to 51 %.",
     "Equipment, instrumentation, safety (emergency stop ≤ 0.5 s, relief valve below 16 barg), coupling pre-selected at 91 N·m and test programme.",
-    "Preliminary study: analytical calculations, assumed lengths, site survey still to do. Supervisor: Mr Aymen Gdouda."]},
+    "Preliminary study: analytical calculations, assumed lengths, site survey still to do."]},
   src:{fr:"Rapport de stage technicien, 3GM Productique, 2025-2026.",en:"Technician internship report, 3GM Production, 2025-2026."},
   gallery:["sndp-implantation.png","sndp-reseau.png"]
 },
@@ -382,12 +382,12 @@ window.PROJECTS = [
     "Base de Transport Nord-Est (BTNE) de la STEG : 6 zones, 12 postes, unités d’exploitation, de maintenance des ouvrages et de contrôle système.",
     "Postes classiques et blindés : transformateur de puissance, régleur en charge, disjoncteur, sectionneurs, jeux de barres, TC et TP, parafoudres.",
     "Systèmes de protection : travées de lignes HTB, travées de transformateurs (relais Buchholz), jeux de barres et départs HTA, auxiliaires.",
-    "Encadrant : Mr Chebbi Mohammed."],
+    ],
     en:[
     "STEG North-East Transmission Base (BTNE): 6 zones, 12 substations, operations, asset maintenance and system control units.",
     "Conventional and gas-insulated substations: power transformer, on-load tap changer, circuit breaker, disconnectors, busbars, current and voltage transformers, surge arresters.",
     "Protection systems: HV line bays, transformer bays (Buchholz relay), MV busbars and feeders, auxiliaries.",
-    "Supervisor: Mr Chebbi Mohammed."]},
+    ]},
   src:{fr:"Rapport de stage d’initiation, 1re Génie Mécanique, 2024-2025. Photos issues du rapport.",en:"Introductory internship report, 1st-year Mechanical Engineering, 2024-2025. Photos taken from the report."},
   gallery:["steg-jdb.jpg"]
 }
@@ -437,7 +437,17 @@ window.DETAILS = {
   app:{fr:["Cas d’école avec des données fictives : paramétrage de l’ERP Prélude (50 articles, 58 liens de nomenclature sur 3 niveaux, 10 gammes de 24 opérations).","Calcul du MRP sur 12 semaines : besoins nets, jalonnement, ordres de fabrication et d’achat.","Comparaison de 9 scénarios d’approvisionnement."],
        en:["Textbook case with fictitious data: Prélude ERP set-up (50 items, 58 BOM links over 3 levels, 10 routings with 24 operations).","12-week MRP run: net requirements, scheduling, manufacturing and purchase orders.","Comparison of 9 supply scenarios."]},
   res:{fr:["Simulation Python de 1 000 tirages aléatoires sur données fictives (entreprise de mobilier métallique) : le scénario S0 subit 104 ruptures article-semaine sur 600.","Le scénario S7 (couverture de 2 semaines sur les achats longs délais et les sous-ensembles, plus 0,5 semaine de stock de sécurité sur les produits finis) les réduit de 46,3 %, pour +4,1 k€ sur 12 semaines.","Les ordres d’achat passent de 328 à 196 et les ordres de fabrication de 102 à 73 avec les lots regroupés.","Limites : données fictives, délais fixes, capacité infinie, aucun coût de rupture chiffré."],
-       en:["Python simulation of 1,000 random draws on fictitious data (metal-furniture company): the S0 baseline suffers 104 item-week stock-outs out of 600.","Scenario S7 (2-week coverage on long-lead purchases and subassemblies, plus half a week of safety stock on finished goods) cuts them by 46.3 % for +€4.1 k over 12 weeks.","Purchase orders fall from 328 to 196 and manufacturing orders from 102 to 73 with grouped lots.","Limits: fictitious data, fixed lead times, infinite capacity, no stock-out cost quantified."]}
+       en:["Python simulation of 1,000 random draws on fictitious data (metal-furniture company): the S0 baseline suffers 104 item-week stock-outs out of 600.","Scenario S7 (2-week coverage on long-lead purchases and subassemblies, plus half a week of safety stock on finished goods) cuts them by 46.3 % for +€4.1 k over 12 weeks.","Purchase orders fall from 328 to 196 and manufacturing orders from 102 to 73 with grouped lots.","Limits: fictitious data, fixed lead times, infinite capacity, no stock-out cost quantified."]},
+  meth:{fr:["MRP (calcul des besoins)", "Nomenclatures et gammes", "Jalonnement", "Stock de sécurité et couverture", "Simulation de 1 000 tirages aléatoires", "Comparaison de 9 scénarios"],
+       en:["MRP (requirements planning)", "Bills of materials and routings", "Scheduling", "Safety stock and coverage", "Simulation of 1,000 random draws", "Comparison of 9 scenarios"]},
+  tools:{fr:["ERP Prélude", "Python"],
+       en:["Prélude ERP", "Python"]},
+  kw:{fr:["ERP", "MRP", "Production Planning", "Inventory Management", "Monte Carlo Simulation", "Bill of Materials", "Scenario Analysis"],
+       en:["ERP", "MRP", "Production Planning", "Inventory Management", "Monte Carlo Simulation", "Bill of Materials", "Scenario Analysis"]},
+  kpi:{fr:[["−46,3 %", "Ruptures article-semaine, scénario S7 contre S0"], ["104 / 600", "Ruptures article-semaine du scénario S0"], ["328 → 196", "Ordres d’achat"], ["102 → 73", "Ordres de fabrication (lots regroupés)"], ["+4,1 k€", "Surcoût du scénario S7 sur 12 semaines"]],
+       en:[["−46.3 %", "Item-week stock-outs, scenario S7 vs S0"], ["104 / 600", "Item-week stock-outs of scenario S0"], ["328 → 196", "Purchase orders"], ["102 → 73", "Manufacturing orders (grouped lots)"], ["+€4.1 k", "Extra cost of scenario S7 over 12 weeks"]]},
+  note:{fr:"Cas d’école, données fictives (entreprise de mobilier métallique). Limites : délais fixes, capacité infinie, aucun coût de rupture chiffré.",
+       en:"Textbook case, fictitious data (metal-furniture company). Limits: fixed lead times, infinite capacity, no stock-out cost quantified."}
 },
 "flowshop": {
   prob:{fr:"Parmi la programmation par contraintes (CP), la PLNE et l’apprentissage par renforcement (Q-learning), laquelle ordonne le mieux les tâches d’un flow shop de permutation pour minimiser le temps total (makespan) ?",
@@ -462,8 +472,8 @@ window.DETAILS = {
 "smed": {
   prob:{fr:"Le changement de série du goulet CNC d’un atelier d’usinage dure 45 minutes et limite la production de toute la ligne : comment le réduire sans investissement lourd, et quel gain de capacité en attendre ?",
         en:"The changeover on the CNC bottleneck of a machining shop takes 45 minutes and limits the whole line: how can it be cut without heavy investment, and what capacity gain can be expected?"},
-  app:{fr:["Cas d’étude : durées de référence fournies par l’enseignant (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.", "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.", "Trois actions peu coûteuses : outils préparés sur chariot avant l’arrêt (−6 min), programme et documents prêts avant l’arrêt (−3 min), préréglage des outils hors machine (−6 min) ; 5S, ECRS, fiche standard et check-list.", "Calcul de capacité (T − n × C) / tc, puis simulation SimPy sans hasard et sur 200 journées avec variabilité."],
-       en:["Case study: reference durations supplied by the teacher (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.", "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.", "Three low-cost actions: tools prepared on a trolley before stopping (−6 min), program and documents ready before stopping (−3 min), tool presetting off the machine (−6 min); 5S, ECRS, standard sheet and checklist.", "Capacity calculation (T − n × C) / tc, then SimPy simulation without randomness and over 200 days with variability."]},
+  app:{fr:["Cas d’étude : durées de référence du cas d’étude (45 → 30 min, 353 → 383 pièces par jour). Aucune mesure ni modification dans un atelier réel.", "VSM, décomposition en 11 tâches (détail illustratif), classement interne/externe et Yamazumi ; 9 min de tâches externes étaient faites machine arrêtée.", "Trois actions peu coûteuses : outils préparés sur chariot avant l’arrêt (−6 min), programme et documents prêts avant l’arrêt (−3 min), préréglage des outils hors machine (−6 min) ; 5S, ECRS, fiche standard et check-list.", "Calcul de capacité (T − n × C) / tc, puis simulation SimPy sans hasard et sur 200 journées avec variabilité."],
+       en:["Case study: reference durations of the case study (45 → 30 min, 353 → 383 parts a day). No measurement or change in a real workshop.", "VSM, breakdown into 11 tasks (illustrative detail), internal/external classification and Yamazumi; 9 min of external tasks were done with the machine stopped.", "Three low-cost actions: tools prepared on a trolley before stopping (−6 min), program and documents ready before stopping (−3 min), tool presetting off the machine (−6 min); 5S, ECRS, standard sheet and checklist.", "Capacity calculation (T − n × C) / tc, then SimPy simulation without randomness and over 200 days with variability."]},
   res:{fr:["Changement : 45 → 30 min (−33 %). Capacité : 353 → 383 pièces par jour (+8,5 %) avec 2 changements par jour.", "Plus on change de série, plus le gain grandit : +3,8 % avec 1 changement par jour, +22,8 % avec 4.", "SimPy sur 200 jours : 352,8 → 382,7 pièces par jour, gain de 30,0 pièces positif chaque jour.", "Limites : détail des tâches, temps disponible (443 min) et temps de cycle sont des valeurs d’illustration ; gain à confirmer par un chronométrage en atelier."],
        en:["Changeover: 45 → 30 min (−33 %). Capacity: 353 → 383 parts a day (+8.5 %) with 2 changeovers a day.", "The more often the line changes over, the bigger the gain: +3.8 % with 1 changeover a day, +22.8 % with 4.", "SimPy over 200 days: 352.8 → 382.7 parts a day, gain of 30.0 parts, positive every day.", "Limits: task detail, available time (443 min) and cycle time are illustrative values; gain to be confirmed by timing in a real workshop."]},
   prob:{fr:"Sur une machine CNC qui est le goulet d’étranglement d’un atelier d’usinage, chaque changement de série immobilise la machine 45 minutes et limite toute la ligne. Objectif : réduire ce temps d’arrêt sans investissement lourd et chiffrer le gain de capacité.",
@@ -476,24 +486,44 @@ window.DETAILS = {
        en:["Lean Manufacturing", "Continuous improvement", "Downtime reduction", "Process analysis", "Bottleneck management", "Simulation"]},
   kpi:{fr:[["45 → 30 min", "Temps de changement de série"], ["−33 %", "Temps d’arrêt machine"], ["353 → 383", "Pièces par jour"], ["+8,5 %", "Capacité de production"], ["200 jours", "Simulés avec SimPy"]],
        en:[["45 → 30 min", "Changeover time"], ["−33 %", "Machine downtime"], ["353 → 383", "Parts per day"], ["+8.5 %", "Production capacity"], ["200 days", "Simulated with SimPy"]]},
-  note:{fr:"Cas d’étude : durées de référence fournies par l’enseignant. Résultats issus d’une analyse et d’une simulation, pas d’une intervention réelle en atelier.",
-       en:"Case study: reference durations supplied by the teacher. Results come from analysis and simulation, not from a real workshop intervention."}
+  note:{fr:"Cas d’étude : durées de référence du cas d’étude. Résultats issus d’une analyse et d’une simulation, pas d’une intervention réelle en atelier.",
+       en:"Case study: reference durations of the case study. Results come from analysis and simulation, not from a real workshop intervention."}
 },
 "iso": {
   prob:{fr:"Comment comprendre la norme ISO 9001 puis la mettre en place dans une entreprise de production de jus de fraise (entreprise fictive) ?",
         en:"How can ISO 9001 be understood and then implemented in a strawberry-juice production company (fictional)?"},
-  app:{fr:["Projet de fin d’année en binôme (Soudana Nour Elhouda), encadré par le Dr Moez Bellamine.","Cartographie des processus (management, réalisation, support).","Processus de production en 5 activités, avec acteurs, ressources et indicateurs.","Procédure de préparation des fraises (PRC.PRE.01), logigramme et fiches d’enregistrement."],
-       en:["End-of-year project in a pair (Soudana Nour Elhouda), supervised by Dr Moez Bellamine.","Process map (management, realisation, support).","Production process in 5 activities, with actors, resources and KPIs.","Strawberry preparation procedure (PRC.PRE.01), flowchart and record forms."]},
+  app:{fr:["Cartographie des processus (management, réalisation, support).","Processus de production en 5 activités, avec acteurs, ressources et indicateurs.","Procédure de préparation des fraises (PRC.PRE.01), logigramme et fiches d’enregistrement."],
+       en:["Process map (management, realisation, support).","Production process in 5 activities, with actors, resources and KPIs.","Strawberry preparation procedure (PRC.PRE.01), flowchart and record forms."]},
   res:{fr:["3 indicateurs de suivi : non-conformité du jus, efficacité des machines d’extraction, non-conformité des emballages.","Procédure de mise en place de la norme (PRC.ELA.01) en 9 étapes, de l’engagement de la direction à l’audit de certification."],
-       en:["3 monitoring KPIs: juice non-conformity rate, extraction machine efficiency, packaging non-conformity rate.","Standard implementation procedure (PRC.ELA.01) in 9 steps, from management commitment to the certification audit."]}
+       en:["3 monitoring KPIs: juice non-conformity rate, extraction machine efficiency, packaging non-conformity rate.","Standard implementation procedure (PRC.ELA.01) in 9 steps, from management commitment to the certification audit."]},
+  meth:{fr:["Approche processus", "Cartographie des processus", "Indicateurs de performance (KPI)", "Cycle PDCA", "Procédures documentées", "Logigramme"],
+       en:["Process approach", "Process mapping", "Performance indicators (KPI)", "PDCA cycle", "Documented procedures", "Flowchart"]},
+  tools:{fr:[],
+       en:[]},
+  kw:{fr:["ISO 9001", "Quality Management", "Process Approach", "KPI", "PDCA", "Quality Procedures"],
+       en:["ISO 9001", "Quality Management", "Process Approach", "KPI", "PDCA", "Quality Procedures"]},
+  kpi:{fr:[["3", "Familles de processus : management, réalisation, support"], ["5", "Activités du processus de production"], ["3", "Indicateurs de suivi"], ["9 étapes", "Procédure de mise en place (PRC.ELA.01)"]],
+       en:[["3", "Process families: management, realisation, support"], ["5", "Activities in the production process"], ["3", "Monitoring KPIs"], ["9 steps", "Implementation procedure (PRC.ELA.01)"]]},
+  note:{fr:"Entreprise fictive de production de jus de fraise.",
+       en:"Fictional strawberry-juice production company."}
 },
 "abaqus": {
   prob:{fr:"Comment le nombre et l’ordre des couches d’une plaque acier-aluminium à gradient fonctionnel (FGM) changent-ils sa rigidité et son énergie de déformation en flexion 3 points et en traction ?",
         en:"How do the number and order of layers in a steel-aluminium functionally graded plate (FGM) change its stiffness and strain energy in 3-point bending and tension?"},
-  app:{fr:["Plaques de 2 à 12 couches, avec empilements alternés et symétriques comparés.","Modèles éléments finis sous Abaqus/Standard, en flexion 3 points et en traction.","Validation du modèle : maillage de 1 mm retenu (variation inférieure à 1 % avec 0,75 mm), comparaison à la loi des mélanges.","PFA 2 en binôme (Mariem Jlili), encadré par le Pr Najjar Walid."],
-       en:["Plates from 2 to 12 layers, with alternating and symmetric stackings compared.","Finite-element models in Abaqus/Standard, in 3-point bending and tension.","Model validation: 1 mm mesh kept (less than 1 % change with 0.75 mm), comparison with the rule of mixtures.","Second-year project in a pair (Mariem Jlili), supervised by Pr Najjar Walid."]},
+  app:{fr:["Plaques de 2 à 12 couches, avec empilements alternés et symétriques comparés.","Modèles éléments finis sous Abaqus/Standard, en flexion 3 points et en traction.","Validation du modèle : maillage de 1 mm retenu (variation inférieure à 1 % avec 0,75 mm), comparaison à la loi des mélanges.",],
+       en:["Plates from 2 to 12 layers, with alternating and symmetric stackings compared.","Finite-element models in Abaqus/Standard, in 3-point bending and tension.","Model validation: 1 mm mesh kept (less than 1 % change with 0.75 mm), comparison with the rule of mixtures.",]},
   res:{fr:["Module apparent de 139,0 à 139,4 GPa pour 139,5 GPa en théorie : écart inférieur à 0,4 % avec la loi des mélanges.","L’énergie de déformation maximale passe de 87,3 % à 70,1 % de celle de l’acier pur quand on passe de 2 à 12 couches.","En flexion, la position des couches compte : les empilements alternés et symétriques donnent des résultats différents."],
-       en:["Apparent modulus of 139.0 to 139.4 GPa against 139.5 GPa in theory: less than 0.4 % from the rule of mixtures.","Maximum strain energy falls from 87.3 % to 70.1 % of pure steel when going from 2 to 12 layers.","In bending, layer position matters: alternating and symmetric stackings give different results."]}
+       en:["Apparent modulus of 139.0 to 139.4 GPa against 139.5 GPa in theory: less than 0.4 % from the rule of mixtures.","Maximum strain energy falls from 87.3 % to 70.1 % of pure steel when going from 2 to 12 layers.","In bending, layer position matters: alternating and symmetric stackings give different results."]},
+  meth:{fr:["Éléments finis", "Flexion 3 points", "Traction", "Loi des mélanges", "Étude de convergence du maillage", "Comparaison d’empilements"],
+       en:["Finite-element analysis", "3-point bending", "Tension", "Rule of mixtures", "Mesh convergence study", "Stacking comparison"]},
+  tools:{fr:["Abaqus/Standard"],
+       en:["Abaqus/Standard"]},
+  kw:{fr:["Finite Element Analysis", "FGM", "Functionally Graded Materials", "Strain Energy", "Mesh Convergence", "Layered Plates"],
+       en:["Finite Element Analysis", "FGM", "Functionally Graded Materials", "Strain Energy", "Mesh Convergence", "Layered Plates"]},
+  kpi:{fr:[["< 0,4 %", "Écart du module apparent avec la loi des mélanges (139,0 à 139,4 pour 139,5 GPa)"], ["87,3 → 70,1 %", "Énergie de déformation maximale, en % de l’acier pur, de 2 à 12 couches"], ["2 à 12", "Couches comparées"], ["1 mm", "Maillage retenu (variation < 1 % avec 0,75 mm)"]],
+       en:[["< 0.4 %", "Gap between apparent modulus and rule of mixtures (139.0 to 139.4 vs 139.5 GPa)"], ["87.3 → 70.1 %", "Maximum strain energy, as % of pure steel, from 2 to 12 layers"], ["2 to 12", "Layers compared"], ["1 mm", "Mesh kept (< 1 % change with 0.75 mm)"]]},
+  note:{fr:"Résultats issus de simulations numériques.",
+       en:"Results come from numerical simulations."}
 },
 "robodk": {
   prob:{fr:"Comment valider hors ligne le déplacement d’un pion entre deux maquettes avec un robot Epson C3 à 6 axes, avant de programmer le robot réel ?",
@@ -501,7 +531,17 @@ window.DETAILS = {
   app:{fr:["Scène RoboDK : robot, pion, deux maquettes et organe terminal modélisés sous CATIA V5.","Trajectoire en MoveJ (articulaire) et MoveL (linéaire) sur 9 cibles : approche, prise, dépose et retour.","Programme SPEL+ pour le contrôleur RC180, généré depuis RoboDK (Python)."],
        en:["RoboDK scene: robot, peg, two mock-ups and end effector modelled in CATIA V5.","MoveJ (joint) and MoveL (linear) trajectory over 9 targets: approach, pick, place and return.","SPEL+ program for the RC180 controller, generated from RoboDK (Python)."]},
   res:{fr:["La simulation valide l’enchaînement des mouvements.","Le rapport ne chiffre pas d’écart avec la cellule réelle."],
-       en:["The simulation validates the motion sequence.","The report gives no figure for the gap with the real cell."]}
+       en:["The simulation validates the motion sequence.","The report gives no figure for the gap with the real cell."]},
+  meth:{fr:["Simulation hors ligne", "Programmation hors ligne", "Mouvements MoveJ (articulaire) et MoveL (linéaire)", "Génération du programme robot"],
+       en:["Offline simulation", "Offline programming", "MoveJ (joint) and MoveL (linear) motions", "Robot program generation"]},
+  tools:{fr:["RoboDK", "CATIA V5", "Python", "SPEL+"],
+       en:["RoboDK", "CATIA V5", "Python", "SPEL+"]},
+  kw:{fr:["Robotics", "Offline Programming", "Robot Simulation", "Trajectory Planning", "Epson C3", "6-axis Robot"],
+       en:["Robotics", "Offline Programming", "Robot Simulation", "Trajectory Planning", "Epson C3", "6-axis Robot"]},
+  kpi:{fr:[["6 axes", "Robot Epson C3"], ["9 cibles", "Approche, prise, dépose et retour"], ["MoveJ + MoveL", "Mouvements articulaires et linéaires"], ["RC180", "Contrôleur visé par le programme SPEL+ généré"]],
+       en:[["6 axes", "Epson C3 robot"], ["9 targets", "Approach, pick, place and return"], ["MoveJ + MoveL", "Joint and linear motions"], ["RC180", "Controller targeted by the generated SPEL+ program"]]},
+  note:{fr:"La simulation valide l’enchaînement des mouvements ; aucun écart chiffré avec la cellule réelle n’est mesuré.",
+       en:"The simulation validates the motion sequence; no gap with the real cell is measured."}
 },
 "cnc": {
   prob:{fr:"Comment passer d’une machine-outil à un programme CN : étudier, modéliser, planifier puis simuler l’usinage d’une pièce ?",
@@ -509,7 +549,17 @@ window.DETAILS = {
   app:{fr:["Étude des machines-outils à 3, 4 et 5 axes.","Modélisation d’une machine 3 axes et d’une machine 5 axes sous CATIA.","Planification du processus de fabrication de la pièce."],
        en:["Study of 3-, 4- and 5-axis machine tools.","Modelling of a 3-axis and a 5-axis machine in CATIA.","Planning of the part’s manufacturing process."]},
   res:{fr:["Génération et simulation des trajectoires d’outil et des programmes CN."],
-       en:["Generation and simulation of tool paths and CNC programs."]}
+       en:["Generation and simulation of tool paths and CNC programs."]},
+  meth:{fr:["Étude des machines-outils 3, 4 et 5 axes", "Modélisation de machines", "Planification du processus de fabrication", "Génération et simulation des trajectoires d’outil"],
+       en:["Study of 3-, 4- and 5-axis machine tools", "Machine modelling", "Manufacturing process planning", "Tool path generation and simulation"]},
+  tools:{fr:["CATIA V5"],
+       en:["CATIA V5"]},
+  kw:{fr:["CNC Machining", "Multi-axis Machining", "CNC Programming", "Tool Path Simulation", "Process Planning", "CAD/CAM"],
+       en:["CNC Machining", "Multi-axis Machining", "CNC Programming", "Tool Path Simulation", "Process Planning", "CAD/CAM"]},
+  kpi:{fr:[["3 · 4 · 5 axes", "Machines-outils étudiées"], ["2", "Machines modélisées (3 axes et 5 axes)"], ["CN", "Programmes générés et simulés"]],
+       en:[["3 · 4 · 5 axes", "Machine tools studied"], ["2", "Machines modelled (3-axis and 5-axis)"], ["CNC", "Programs generated and simulated"]]},
+  note:{fr:"Aucun indicateur chiffré pour ce projet.",
+       en:"No quantified indicator for this project."}
 },
 "pao": {
   prob:{fr:"Comment concevoir une pièce forgée ou moulée qu’on peut démouler et usiner : dépouilles, congés, surépaisseurs, plan de joint ?",
@@ -517,7 +567,17 @@ window.DETAILS = {
   app:{fr:["TP1 : galet en acier C35, dépouilles de 3° et 6°, congés de 0,5 à 1,5 mm.","TP2 : bielle forgée, congés de 1 mm, plan de joint, matrices d’estampage et mise en plan.","TP3 : moulage en sable d’un mors de serre-joint sous CATIA V5."],
        en:["Lab 1: C35 steel roller, 3° and 6° draft, 0.5 to 1.5 mm fillets.","Lab 2: forged connecting rod, 1 mm fillets, parting line, forging dies and drawing.","Lab 3: sand casting of a clamp jaw in CATIA V5."]},
   res:{fr:["TP3 : 14 surépaisseurs, noyau de 0,24 kg, masselottes H/D = 2, chenal de 20 × 40 mm.","Pièces, matrices et moule modélisés, avec les mises en plan de la bielle et du mors."],
-       en:["Lab 3: 14 machining allowances, 0.24 kg core, risers with H/D = 2, 20 × 40 mm runner.","Parts, dies and mould modelled, with drawings of the rod and the jaw."]}
+       en:["Lab 3: 14 machining allowances, 0.24 kg core, risers with H/D = 2, 20 × 40 mm runner.","Parts, dies and mould modelled, with drawings of the rod and the jaw."]},
+  meth:{fr:["Conception pour le forgeage", "Conception pour le moulage", "Dépouilles, congés et surépaisseurs", "Plan de joint", "Matrices d’estampage", "Mise en plan"],
+       en:["Design for forging", "Design for casting", "Draft, fillets and machining allowances", "Parting line", "Forging dies", "Technical drawing"]},
+  tools:{fr:["CATIA V5"],
+       en:["CATIA V5"]},
+  kw:{fr:["CAD", "Forging Design", "Casting Design", "Draft Angles", "Parting Line", "Die Design"],
+       en:["CAD", "Forging Design", "Casting Design", "Draft Angles", "Parting Line", "Die Design"]},
+  kpi:{fr:[["3 TP", "Galet, bielle forgée, mors de serre-joint moulé"], ["14", "Surépaisseurs d’usinage (TP3)"], ["0,24 kg", "Noyau (TP3)"], ["H/D = 2", "Masselottes (TP3)"], ["20 × 40 mm", "Chenal (TP3)"]],
+       en:[["3 labs", "Roller, forged rod, cast clamp jaw"], ["14", "Machining allowances (lab 3)"], ["0.24 kg", "Core (lab 3)"], ["H/D = 2", "Risers (lab 3)"], ["20 × 40 mm", "Runner (lab 3)"]]},
+  note:{fr:"Pièces, matrices et moule modélisés, avec les mises en plan de la bielle et du mors.",
+       en:"Parts, dies and mould modelled, with drawings of the rod and the jaw."}
 },
 "cuve": {
   prob:{fr:"Comment limiter le débit de rejet des eaux pluviales vers le réseau en cas d’orage ?",
@@ -525,38 +585,88 @@ window.DETAILS = {
   app:{fr:["Modélisation 3D sous CATIA V5 d’une cuve de 1 500 L à nervures radiales, d’après un plan constructeur.","Fonction étudiée, d’après la fiche d’un autre modèle de cuve de régulation (1 000 L) : vanne calibrée de 0,75 à 2,5 l/s et pompe à flotteur. La cuve modélisée (1 500 L) et cette fiche ne sont pas le même produit."],
        en:["3D model in CATIA V5 of a 1,500 L ribbed tank, from a manufacturer’s drawing.","Function studied, from the datasheet of another regulation tank model (1,000 L): valve calibrated from 0.75 to 2.5 l/s and float pump. The modelled tank (1,500 L) and that datasheet are not the same product."]},
   res:{fr:["Corps bombé de Ø1 500 mm et 1 725 mm de haut, col cylindrique de Ø745 mm, raccords de Ø110 mm."],
-       en:["Domed body Ø1,500 mm and 1,725 mm tall, cylindrical neck Ø745 mm, Ø110 mm connections."]}
+       en:["Domed body Ø1,500 mm and 1,725 mm tall, cylindrical neck Ø745 mm, Ø110 mm connections."]},
+  meth:{fr:["Modélisation 3D d’après un plan constructeur", "Étude de la fonction de régulation de débit"],
+       en:["3D modelling from a manufacturer’s drawing", "Study of the flow-regulation function"]},
+  tools:{fr:["CATIA V5"],
+       en:["CATIA V5"]},
+  kw:{fr:["3D Modelling", "Stormwater Management", "Rainwater Retention", "Flow Regulation", "Product Design"],
+       en:["3D Modelling", "Stormwater Management", "Rainwater Retention", "Flow Regulation", "Product Design"]},
+  kpi:{fr:[["1 500 L", "Cuve à nervures radiales modélisée"], ["Ø1 500 × 1 725 mm", "Corps bombé"], ["Ø745 mm", "Col cylindrique"], ["Ø110 mm", "Raccords"]],
+       en:[["1,500 L", "Ribbed tank modelled"], ["Ø1,500 × 1,725 mm", "Domed body"], ["Ø745 mm", "Cylindrical neck"], ["Ø110 mm", "Connections"]]},
+  note:{fr:"La fonction de régulation est décrite d’après la fiche d’un modèle de 1 000 L, différent du modèle de 1 500 L modélisé.",
+       en:"The regulation function is described from the datasheet of a 1,000 L model, different from the 1,500 L model that was modelled."}
 },
 "tamis": {
   prob:{fr:"Comment remplacer le tamisage du sable à la main par un tamis motorisé qui fait un va-et-vient horizontal ?",
         en:"How can hand sieving of sand be replaced by a motorised sieve with a horizontal back-and-forth motion?"},
-  app:{fr:["Analyse fonctionnelle : FS1 tamiser le sable brut (50 %), FS2 déchets dans des seaux (30 %), FS3 régler et contrôler (10 %), FS4 se stabiliser (10 %).","Conception sous SolidWorks d’un système bielle-manivelle.","Projet en binôme (Mariem Jlili), 2GM."],
-       en:["Functional analysis: FS1 sieve raw sand (50 %), FS2 waste into buckets (30 %), FS3 adjust and control (10 %), FS4 stay stable (10 %).","Design in SolidWorks of a crank-rod system.","Pair project (Mariem Jlili), 2nd year."]},
+  app:{fr:["Analyse fonctionnelle : FS1 tamiser le sable brut (50 %), FS2 déchets dans des seaux (30 %), FS3 régler et contrôler (10 %), FS4 se stabiliser (10 %).","Conception sous SolidWorks d’un système bielle-manivelle.",],
+       en:["Functional analysis: FS1 sieve raw sand (50 %), FS2 waste into buckets (30 %), FS3 adjust and control (10 %), FS4 stay stable (10 %).","Design in SolidWorks of a crank-rod system.",]},
   res:{fr:["Le rapport s’arrête à la conception : aucun prototype ni essai chiffré.","Cahier des charges technique : course de 20 à 50 mm à 2 à 5 Hz, maille interchangeable (2 mm pour le sable fin, 5 mm pour le mortier), pente de 5 à 10°.","AMDEC de cinq composants, carter obligatoire et arrêt d’urgence."],
-       en:["The report stops at design: no prototype and no measured test.","Technical specification: stroke of 20 to 50 mm at 2 to 5 Hz, interchangeable mesh (2 mm for fine sand, 5 mm for mortar), 5 to 10° slope.","FMEA of five components, mandatory guard and emergency stop."]}
+       en:["The report stops at design: no prototype and no measured test.","Technical specification: stroke of 20 to 50 mm at 2 to 5 Hz, interchangeable mesh (2 mm for fine sand, 5 mm for mortar), 5 to 10° slope.","FMEA of five components, mandatory guard and emergency stop."]},
+  meth:{fr:["Analyse fonctionnelle", "Cahier des charges technique", "Système bielle-manivelle", "AMDEC (FMEA)"],
+       en:["Functional analysis", "Technical specification", "Crank-rod mechanism", "FMEA"]},
+  tools:{fr:["SolidWorks"],
+       en:["SolidWorks"]},
+  kw:{fr:["Mechanical Design", "Functional Analysis", "FMEA", "Crank-Rod Mechanism", "Design Specification"],
+       en:["Mechanical Design", "Functional Analysis", "FMEA", "Crank-Rod Mechanism", "Design Specification"]},
+  kpi:{fr:[["20 à 50 mm", "Course visée du va-et-vient"], ["2 à 5 Hz", "Fréquence visée"], ["2 mm · 5 mm", "Mailles interchangeables (sable fin, mortier)"], ["5", "Composants étudiés par AMDEC"]],
+       en:[["20 to 50 mm", "Target stroke"], ["2 to 5 Hz", "Target frequency"], ["2 mm · 5 mm", "Interchangeable meshes (fine sand, mortar)"], ["5", "Components studied by FMEA"]]},
+  note:{fr:"Le rapport s’arrête à la conception : valeurs du cahier des charges, ni prototype ni essai chiffré.",
+       en:"The report stops at design: specification values, no prototype and no measured test."}
 },
 "aquacatch": {
   prob:{fr:"Comment capter et valoriser les déchets flottants des oueds, canaux et ports avant qu’ils n’atteignent la mer, avec un modèle économique viable en Tunisie ?",
         en:"How can floating waste in wadis, canals and ports be captured and recovered before it reaches the sea, with a viable business model in Tunisia?"},
-  app:{fr:["Projet du cours Création d’Entreprise (ENSIT, 3GM Productique), en équipe de trois : Forkan Chrigui, Farah Hammami, Fatma Trabelsi. Mon rôle : technique et production (conception des filets et barrages, fabrication, installation, SAV, contrôle qualité).","Offre tout-en-un : capter, retirer puis valoriser les déchets flottants, avec fabrication locale, installation et entretien, pour environ 14 000 TND par site la première année.","Marché : ports en priorité, puis municipalités, zones industrielles (site pilote) et hôtels (prescripteurs).","Forme juridique : SARL à trois associés ; autorisations d’exploitation à confirmer."],
-       en:["Project for the Business Creation course (ENSIT, 3GM Production), in a team of three: Forkan Chrigui, Farah Hammami, Fatma Trabelsi. My role: technical and production (design of nets and booms, manufacturing, installation, after-sales, quality control).","All-in-one offer: capture, remove, then recover floating waste, with local manufacturing, installation and maintenance, for about 14,000 TND per site in year one.","Market: ports first, then municipalities, industrial zones (pilot site) and hotels (prescribers).","Legal form: limited liability company (SARL) with three partners; operating permits to be confirmed."]},
-  res:{fr:["Seuil de rentabilité à 7 sites par an : marge de 6 200 TND par site pour 39 600 TND de charges fixes, et +22 400 TND à 10 sites.","Lancement de 24 500 TND (12 000 d’apport, 12 500 de prêt) ; besoin en fonds de roulement d’environ 19 500 TND, couvert par un acompte de 40 %, un pilote payé à 30 jours et une ligne de 15 000 TND.","Label Startup Act possible mais non acquis : aucune aide n’est comptée.","Prix, taux de conversion et chiffre d’affaires sont des hypothèses de l’équipe, à valider par entretiens, devis et pilote."],
-       en:["Break-even at 7 sites a year: margin of 6,200 TND per site against 39,600 TND of fixed costs, and +22,400 TND at 10 sites.","24,500 TND launch budget (12,000 contribution, 12,500 loan); working-capital need of about 19,500 TND, covered by a 40 % deposit, a pilot paid at 30 days and a 15,000 TND credit line.","Startup Act label possible but not guaranteed: no subsidy is counted.","Prices, conversion rate and revenue are team assumptions, to be validated through interviews, quotes and a pilot."]}
+  app:{fr:["Projet du cours Création d’Entreprise (ENSIT, 3GM Productique). Mon rôle : technique et production (conception des filets et barrages, fabrication, installation, SAV, contrôle qualité).","Offre tout-en-un : capter, retirer puis valoriser les déchets flottants, avec fabrication locale, installation et entretien, pour environ 14 000 TND par site la première année.","Marché : ports en priorité, puis municipalités, zones industrielles (site pilote) et hôtels (prescripteurs).","Forme juridique : SARL ; autorisations d’exploitation à confirmer."],
+       en:["Project for the Business Creation course (ENSIT, 3GM Production). My role: technical and production (design of nets and booms, manufacturing, installation, after-sales, quality control).","All-in-one offer: capture, remove, then recover floating waste, with local manufacturing, installation and maintenance, for about 14,000 TND per site in year one.","Market: ports first, then municipalities, industrial zones (pilot site) and hotels (prescribers).","Legal form: limited liability company (SARL); operating permits to be confirmed."]},
+  res:{fr:["Seuil de rentabilité à 7 sites par an : marge de 6 200 TND par site pour 39 600 TND de charges fixes, et +22 400 TND à 10 sites.","Lancement de 24 500 TND (12 000 d’apport, 12 500 de prêt) ; besoin en fonds de roulement d’environ 19 500 TND, couvert par un acompte de 40 %, un pilote payé à 30 jours et une ligne de 15 000 TND.","Label Startup Act possible mais non acquis : aucune aide n’est comptée.","Prix, taux de conversion et chiffre d’affaires sont des hypothèses de travail, à valider par entretiens, devis et pilote."],
+       en:["Break-even at 7 sites a year: margin of 6,200 TND per site against 39,600 TND of fixed costs, and +22,400 TND at 10 sites.","24,500 TND launch budget (12,000 contribution, 12,500 loan); working-capital need of about 19,500 TND, covered by a 40 % deposit, a pilot paid at 30 days and a 15,000 TND credit line.","Startup Act label possible but not guaranteed: no subsidy is counted.","Prices, conversion rate and revenue are working assumptions, to be validated through interviews, quotes and a pilot."]},
+  meth:{fr:["Business plan", "Étude de marché", "Étude financière (seuil de rentabilité, financement, trésorerie)", "Forme juridique"],
+       en:["Business plan", "Market study", "Financial study (break-even, financing, cash flow)", "Legal form"]},
+  tools:{fr:[],
+       en:[]},
+  kw:{fr:["Entrepreneurship", "Business Plan", "Break-even Analysis", "Financial Study", "Startup Act", "Waste Recovery"],
+       en:["Entrepreneurship", "Business Plan", "Break-even Analysis", "Financial Study", "Startup Act", "Waste Recovery"]},
+  kpi:{fr:[["7 sites par an", "Seuil de rentabilité"], ["6 200 TND", "Marge par site"], ["24 500 TND", "Budget de lancement"], ["≈ 19 500 TND", "Besoin en fonds de roulement"], ["+22 400 TND", "Résultat à 10 sites par an"]],
+       en:[["7 sites a year", "Break-even"], ["6,200 TND", "Margin per site"], ["24,500 TND", "Launch budget"], ["≈ 19,500 TND", "Working-capital need"], ["+22,400 TND", "Result at 10 sites a year"]]},
+  note:{fr:"Prix, taux de conversion et chiffre d’affaires sont des hypothèses de travail, à valider par entretiens, devis et pilote.",
+       en:"Prices, conversion rate and revenue are working assumptions, to be validated through interviews, quotes and a pilot."}
 },
 "sndp": {
   prob:{fr:"Dimensionner un skid de pompage de gasoil (50 m³/h sous 65 m) pour le soutage des navires à la station Marina Bizerte : transférer le gasoil du camion-citerne vers les soutes, à débit maîtrisé et en sécurité.",
         en:"Size a diesel pumping skid (50 m³/h at 65 m) for ship bunkering at the Marina Bizerte station: transfer diesel from the tanker truck to the ship’s tanks at a controlled flow rate and safely."},
   app:{fr:["Analyse fonctionnelle APTE : 3 fonctions de service, 7 exigences, cahier des charges.","Vérification de la base d’étude : Δp = 5,36 bar, puissance hydraulique 7,44 kW, puissance à l’arbre 10,9 kW (13,2 kW dans la consultation), couple 36 N·m.","Réseau supposé de 13 à 24 m ; aux lois de similitude, à 80 % de vitesse le débit tombe à 80 %, la hauteur à 64 % et la puissance à 51 %.","Équipements, instrumentation, sécurité (arrêt d’urgence ≤ 0,5 s, soupape sous 16 barg), accouplement présélectionné à 91 N·m et programme d’essais."],
        en:["APTE functional analysis: 3 service functions, 7 requirements, functional specification.","Check of the design basis: Δp = 5.36 bar, hydraulic power 7.44 kW, shaft power 10.9 kW (13.2 kW in the tender), torque 36 N·m.","Assumed network of 13 to 24 m; by similarity laws, at 80 % speed flow falls to 80 %, head to 64 % and power to 51 %.","Equipment, instrumentation, safety (emergency stop ≤ 0.5 s, relief valve below 16 barg), coupling pre-selected at 91 N·m and test programme."]},
-  res:{fr:["Moteur de 18,5 kW proposé, avec une marge d’environ 40 % par rapport aux 13,2 kW de la consultation.","Points à clarifier avec la SNDP : refoulement de 7 bar non atteint avec 65 m, marge de NPSH de 0,2 m sur la courbe de la consultation.","La vanne de régulation devrait absorber 40 à 52 m des 65 m fournis.","Étude préliminaire : calculs analytiques, longueurs supposées, relevé du site à faire. Encadrant : M. Aymen Gdouda."],
-       en:["18.5 kW motor proposed, with about 40 % margin over the 13.2 kW of the tender.","Points to clarify with SNDP: 7 bar discharge not reached with 65 m, NPSH margin of only 0.2 m on the tender curve.","The control valve would absorb 40 to 52 m of the 65 m delivered.","Preliminary study: analytical calculations, assumed lengths, site survey still to do. Supervisor: Mr Aymen Gdouda."]}
+  res:{fr:["Moteur de 18,5 kW proposé, avec une marge d’environ 40 % par rapport aux 13,2 kW de la consultation.","Points à clarifier avec la SNDP : refoulement de 7 bar non atteint avec 65 m, marge de NPSH de 0,2 m sur la courbe de la consultation.","La vanne de régulation devrait absorber 40 à 52 m des 65 m fournis.","Étude préliminaire : calculs analytiques, longueurs supposées, relevé du site à faire."],
+       en:["18.5 kW motor proposed, with about 40 % margin over the 13.2 kW of the tender.","Points to clarify with SNDP: 7 bar discharge not reached with 65 m, NPSH margin of only 0.2 m on the tender curve.","The control valve would absorb 40 to 52 m of the 65 m delivered.","Preliminary study: analytical calculations, assumed lengths, site survey still to do."]},
+  meth:{fr:["Analyse fonctionnelle APTE", "Dimensionnement hydraulique", "Lois de similitude", "Choix du moteur et de l’accouplement", "Sécurité et instrumentation"],
+       en:["APTE functional analysis", "Hydraulic sizing", "Similarity laws", "Motor and coupling selection", "Safety and instrumentation"]},
+  tools:{fr:[],
+       en:[]},
+  kw:{fr:["Centrifugal Pump", "Pump Sizing", "ATEX", "Fluid Mechanics", "Bunkering", "Functional Analysis"],
+       en:["Centrifugal Pump", "Pump Sizing", "ATEX", "Fluid Mechanics", "Bunkering", "Functional Analysis"]},
+  kpi:{fr:[["18,5 kW", "Moteur proposé, environ 40 % de marge sur les 13,2 kW de la consultation"], ["50 m³/h · 65 m", "Point de fonctionnement visé"], ["5,36 bar", "Δp calculée"], ["10,9 kW", "Puissance à l’arbre"], ["0,2 m", "Marge de NPSH sur la courbe de la consultation"]],
+       en:[["18.5 kW", "Motor proposed, about 40 % margin over the 13.2 kW of the tender"], ["50 m³/h · 65 m", "Target operating point"], ["5.36 bar", "Calculated Δp"], ["10.9 kW", "Shaft power"], ["0.2 m", "NPSH margin on the tender curve"]]},
+  note:{fr:"Étude préliminaire : calculs analytiques, longueurs supposées, relevé du site à faire.",
+       en:"Preliminary study: analytical calculations, assumed lengths, site survey still to do."}
 },
 "steg": {
   prob:{fr:"Comprendre comment une base de transport d’électricité exploite, entretient et protège ses postes.",
         en:"Understand how an electricity transmission base operates, maintains and protects its substations."},
   app:{fr:["Base de Transport Nord-Est (BTNE) de la STEG : 6 zones, 12 postes, unités d’exploitation, de maintenance des ouvrages et de contrôle système.","Postes classiques et blindés : transformateur de puissance, régleur en charge, disjoncteur, sectionneurs, jeux de barres, TC et TP, parafoudres."],
        en:["STEG North-East Transmission Base (BTNE): 6 zones, 12 substations, operations, asset maintenance and system control units.","Conventional and gas-insulated substations: power transformer, on-load tap changer, circuit breaker, disconnectors, busbars, current and voltage transformers, surge arresters."]},
-  res:{fr:["Systèmes de protection étudiés : travées de lignes HTB, travées de transformateurs (relais Buchholz), jeux de barres et départs HTA, auxiliaires.","Stage d’initiation de 4 semaines. Encadrant : Mr Chebbi Mohammed."],
-       en:["Protection systems studied: HV line bays, transformer bays (Buchholz relay), MV busbars and feeders, auxiliaries.","4-week introductory internship. Supervisor: Mr Chebbi Mohammed."]}
+  res:{fr:["Systèmes de protection étudiés : travées de lignes HTB, travées de transformateurs (relais Buchholz), jeux de barres et départs HTA, auxiliaires.","Stage d’initiation de 4 semaines."],
+       en:["Protection systems studied: HV line bays, transformer bays (Buchholz relay), MV busbars and feeders, auxiliaries.","4-week introductory internship."]},
+  meth:{fr:["Exploitation des postes", "Maintenance des ouvrages", "Contrôle système", "Systèmes de protection"],
+       en:["Substation operation", "Asset maintenance", "System control", "Protection systems"]},
+  tools:{fr:[],
+       en:[]},
+  kw:{fr:["High Voltage Substations", "HTB / HTA", "Power System Protection", "Maintenance", "Power Transformer", "Buchholz Relay"],
+       en:["High Voltage Substations", "HV / MV", "Power System Protection", "Maintenance", "Power Transformer", "Buchholz Relay"]},
+  kpi:{fr:[["4 semaines", "Stage d’initiation"], ["6 zones", "Base de Transport Nord-Est"], ["12 postes", "Postes de la base"], ["4", "Systèmes de protection étudiés"]],
+       en:[["4 weeks", "Introductory internship"], ["6 zones", "North-East Transmission Base"], ["12", "Substations of the base"], ["4", "Protection systems studied"]]},
+  note:{fr:"Stage d’initiation : aucun indicateur de performance chiffré.",
+       en:"Introductory internship: no quantified performance indicator."}
 }
 };
