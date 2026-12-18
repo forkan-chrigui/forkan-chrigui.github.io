@@ -202,7 +202,7 @@ window.PROJECTS = [
   src:{fr:"Fiche de synthèse SMED.",en:"SMED summary sheet."}
 },
 {
-  id:"iso", cat:"prod", img:"iso-carto.png", period:"2023–2024",
+  id:"iso", cat:"prod", img:"iso-carto.png", period:"2024–2025",
   alt:{fr:"Cartographie des processus d’une entreprise fictive de jus de fraise",en:"Process map of a fictional strawberry-juice company"},
   title:{fr:"ISO 9001 : projet de fin d’année",en:"ISO 9001: end-of-year project"},
   tags:["ISO 9001","Processus","KPI","PDCA"],
@@ -218,7 +218,7 @@ window.PROJECTS = [
     "Process map (management, realisation, support) and a production process in 5 activities with actors, resources and 3 KPIs: juice non-conformity rate, extraction machine efficiency, packaging non-conformity rate.",
     "Strawberry preparation procedure (PRC.PRE.01), flowchart and record forms.",
     "Standard implementation procedure (PRC.ELA.01) in 9 steps, from management commitment to the certification audit."]},
-  src:{fr:"Rapport de projet de fin d’année, 1re Génie Mécanique, 2023-2024.",en:"End-of-year project report, 1st-year Mechanical Engineering, 2023-2024."}
+  src:{fr:"Rapport de projet de fin d’année, 1re Génie Mécanique, 2024-2025.",en:"End-of-year project report, 1st-year Mechanical Engineering, 2024-2025."}
 },
 {
   id:"abaqus", cat:"sim", img:"abaqus-deformation.jpg", period:"01–05/2026",
@@ -320,12 +320,12 @@ window.PROJECTS = [
     "Analyse fonctionnelle : FS1 tamiser le sable brut (50 %), FS2 déchets dans des seaux (30 %), FS3 régler et contrôler (10 %), FS4 se stabiliser (10 %).",
     "Maille interchangeable de 2 ou 5 mm, pente de 5 à 10°.",
     "AMDEC de cinq composants, carter et arrêt d’urgence.",
-    "Projet en binôme (Mariem Jlili), 2GM."],
+    "Projet en binôme (Mariem Jlili), 1GM."],
     en:[
     "Functional analysis: FS1 sieve raw sand (50 %), FS2 waste into buckets (30 %), FS3 adjust and control (10 %), FS4 stay stable (10 %).",
     "Interchangeable 2 or 5 mm mesh, 5 to 10° slope.",
     "FMEA of five components, guard and emergency stop.",
-    "Pair project (Mariem Jlili), 2nd year."]},
+    "Pair project (Mariem Jlili), 1st year."]},
   src:{fr:"Rapport de projet d’ingénierie des systèmes, 2024-2025.",en:"Systems engineering project report, 2024-2025."}
 },
 {
@@ -374,7 +374,7 @@ window.PROJECTS = [
     "Assumed network of 13 to 24 m for 65 m delivered: the control valve would absorb 40 to 52 m. By similarity laws, at 80 % speed flow falls to 80 %, head to 64 % and power to 51 %.",
     "Equipment, instrumentation, safety (emergency stop ≤ 0.5 s, relief valve below 16 barg), coupling pre-selected at 91 N·m and test programme.",
     "Preliminary study: analytical calculations, assumed lengths, site survey still to do. Supervisor: Mr Aymen Gdouda."]},
-  src:{fr:"Rapport de stage technicien, 3GM Productique, 2025-2026.",en:"Technician internship report, 3GM Production, 2025-2026."},
+  src:{fr:"Rapport de stage technicien, 2e Génie Mécanique, 2025-2026.",en:"Technician internship report, 2nd-year Mechanical Engineering, 2025-2026."},
   gallery:["sndp-implantation.png","sndp-reseau.png"]
 },
 {
